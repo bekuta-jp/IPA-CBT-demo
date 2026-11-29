@@ -228,8 +228,12 @@ def generate(root:Path)->dict:
             if not set(m['completeGroups']) <= known:raise ValueError('Unknown parent')
             labels=set()
             for f in m['fields']:
-                if f['parent'] not in known or f['id'] in labels or f.get('grading')!='llm' or f['verified'] is not False:
+                if f['parent'] not in known or f['id'] in labels:
                     raise ValueError('Metadata integrity error '+ss)
+                if not f.get('reviewedSource') and (f.get('grading')!='llm' or f['verified'] is not False):
+                    raise ValueError('Unreviewed field changed grading '+ss)
+                if f.get('grading')=='exact' and (f.get('verified') is not True or not f.get('correct')):
+                    raise ValueError('Invalid reviewed exact grading '+ss)
                 labels.add(f['id'])
             for group in m['completeGroups']:
                 if not any(f['parent']==group for f in m['fields']):raise ValueError('Empty completed group')
