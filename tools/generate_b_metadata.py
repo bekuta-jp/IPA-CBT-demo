@@ -218,6 +218,22 @@ def generate(root:Path)->dict:
                     entry.update(updates)
                     entry['reviewedSource']='IPA公開問題冊子の設問画像（問1）'
             result['reviewStatus']='partially_verified'
+        for question_no,replacements in review.get('fieldSplits',{}).get(id,{}).items():
+            if question_no not in result['questions']:raise ValueError(f'Unknown reviewed split question {id} {question_no}')
+            fields=result['questions'][question_no]['fields']
+            for old_id,new_fields in replacements.items():
+                positions=[i for i,f in enumerate(fields) if f['id']==old_id]
+                if len(positions)!=1:raise ValueError(f'Cannot uniquely split {id} {question_no} {old_id}')
+                before=fields[positions[0]]
+                if not isinstance(new_fields,list) or len(new_fields)<2:raise ValueError('Invalid reviewed split list')
+                if any(f.get('parent')!=before['parent'] or not f.get('reference') or not f.get('id') for f in new_fields):
+                    raise ValueError(f'Invalid split field provenance {id} {old_id}')
+                if any(f.get('grading')=='exact' and (f.get('verified') is not True or not f.get('correct') or f.get('type') not in ('single','multi','dropdown','word')) for f in new_fields):
+                    raise ValueError(f'Unverified split exact answer {id} {old_id}')
+                verified_children=[dict(f,reviewedSource='IPA公開問題冊子の設問画像（問1）') for f in new_fields]
+                fields[positions[0]:positions[0]+1]=verified_children
+            if len({f['id'] for f in fields})!=len(fields):raise ValueError(f'Duplicate reviewed field ID {id} {question_no}')
+            result['reviewStatus']='partially_verified'
         dest=root/'sets'/f'b-meta-{ss}.json'
         dest.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         # Validate every group either has a safely split answer field or falls back.
