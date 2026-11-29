@@ -66,7 +66,7 @@ def main():
         assert gotReview==expectedReview,(sid,gotReview,expectedReview)
     assert total['bigQuestions']==209
     assert total['reviewed']==sum(len(v) for s in manual['sessions'].values() for v in s.values())
-    assert total['reviewed']>=70
+    assert total['reviewed']>=140
     print('QA COMPLETE',json.dumps(total,ensure_ascii=False))
     print('NOTE: structural validation is NOT a full visual review of all question scans')
 
