@@ -216,7 +216,7 @@ def generate(root:Path)->dict:
                         if updates.get('grading')=='exact' and not set(updates.get('correct',[]))<=set(options):
                             raise ValueError(f'Answer not among choices {id} {field_id}')
                     entry.update(updates)
-                    entry['reviewedSource']='IPA公開問題冊子の設問画像（問1）'
+                    entry['reviewedSource']=f'IPA公開問題冊子の設問画像（問{question_no}）'
             result['reviewStatus']='partially_verified'
         for question_no,replacements in review.get('fieldSplits',{}).get(id,{}).items():
             if question_no not in result['questions']:raise ValueError(f'Unknown reviewed split question {id} {question_no}')
@@ -230,7 +230,7 @@ def generate(root:Path)->dict:
                     raise ValueError(f'Invalid split field provenance {id} {old_id}')
                 if any(f.get('grading')=='exact' and (f.get('verified') is not True or not f.get('correct') or f.get('type') not in ('single','multi','dropdown','word')) for f in new_fields):
                     raise ValueError(f'Unverified split exact answer {id} {old_id}')
-                verified_children=[dict(f,reviewedSource='IPA公開問題冊子の設問画像（問1）') for f in new_fields]
+                verified_children=[dict(f,reviewedSource=f'IPA公開問題冊子の設問画像（問{question_no}）') for f in new_fields]
                 fields[positions[0]:positions[0]+1]=verified_children
             if len({f['id'] for f in fields})!=len(fields):raise ValueError(f'Duplicate reviewed field ID {id} {question_no}')
             result['reviewStatus']='partially_verified'
