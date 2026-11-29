@@ -85,13 +85,13 @@
           "id": "s3-2",
           "label": "設問3 (2) b",
           "prompt": "原本の「設問3 (2) b」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "3\n                                           順不同"
+          "reference": "3"
         },
         {
           "parent": "s3",
@@ -338,13 +338,13 @@
           "id": "s3-3",
           "label": "設問3 オ",
           "prompt": "原本の「設問3 オ」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "pe.val1\n                                           順不同"
+          "reference": "pe.val1"
         },
         {
           "parent": "s3",

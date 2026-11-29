@@ -71,13 +71,13 @@
           "id": "s3-2",
           "label": "設問3 (2) d",
           "prompt": "原本の「設問3 (2) d」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "個人情報と指紋情報を物理的に分けて管理できる\n                                          順不同"
+          "reference": "個人情報と指紋情報を物理的に分けて管理できる"
         },
         {
           "parent": "s3",
@@ -1208,13 +1208,13 @@
           "id": "s4-1",
           "label": "設問4 b",
           "prompt": "原本の「設問4 b」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "権限マスタ\n                                          順不同"
+          "reference": "権限マスタ"
         },
         {
           "parent": "s4",

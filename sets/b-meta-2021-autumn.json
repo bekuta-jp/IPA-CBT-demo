@@ -816,13 +816,13 @@
           "id": "s3-3",
           "label": "設問3 (2) c",
           "prompt": "原本の「設問3 (2) c」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "choice_symbol_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "イ\n                                           順不同"
+          "reference": "イ"
         },
         {
           "parent": "s3",
@@ -842,13 +842,13 @@
           "id": "s3-5",
           "label": "設問3 (2) e",
           "prompt": "原本の「設問3 (2) e」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "choice_symbol_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ウ\n                                           順不同"
+          "reference": "ウ"
         },
         {
           "parent": "s3",

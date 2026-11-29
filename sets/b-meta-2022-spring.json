@@ -665,13 +665,13 @@
           "id": "s1-1",
           "label": "設問1 (1) a",
           "prompt": "原本の「設問1 (1) a」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "施設コード\n                                           順不同"
+          "reference": "施設コード"
         },
         {
           "parent": "s1",
@@ -985,13 +985,13 @@
           "id": "s4-1",
           "label": "設問4 a",
           "prompt": "原本の「設問4 a」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ヘッダレコードのデータレコード件数\n                                           順不同"
+          "reference": "ヘッダレコードのデータレコード件数"
         },
         {
           "parent": "s4",
@@ -1286,13 +1286,13 @@
           "id": "s3-1",
           "label": "設問3 c",
           "prompt": "原本の「設問3 c」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "出荷指図データ\n                                           順不同"
+          "reference": "出荷指図データ"
         },
         {
           "parent": "s3",
@@ -1312,13 +1312,13 @@
           "id": "s4-1",
           "label": "設問4 e",
           "prompt": "原本の「設問4 e」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "choice_symbol_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "カ\n                                           順不同"
+          "reference": "カ"
         },
         {
           "parent": "s4",
@@ -1338,13 +1338,13 @@
           "id": "s4-3",
           "label": "設問4 g",
           "prompt": "原本の「設問4 g」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "choice_symbol_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ク\n                                           順不同"
+          "reference": "ク"
         },
         {
           "parent": "s4",

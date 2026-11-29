@@ -907,13 +907,13 @@
           "id": "s1-2",
           "label": "設問1 b",
           "prompt": "原本の「設問1 b」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "choice_symbol_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "エ\n                                          順不同"
+          "reference": "エ"
         },
         {
           "parent": "s1",
@@ -1300,13 +1300,13 @@
           "id": "s5-1",
           "label": "設問5 c",
           "prompt": "原本の「設問5 c」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "アクセスログ\n                                          順不同"
+          "reference": "アクセスログ"
         },
         {
           "parent": "s5",

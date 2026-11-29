@@ -2,7 +2,7 @@
   "schemaVersion": "ap-b-field-meta-v1",
   "setId": "ap-b-2018-spring",
   "revision": "automated-provisional-2026-11",
-  "reviewStatus": "unverified",
+  "reviewStatus": "partially_verified",
   "title": "2018年度 春期（旧午後・科目B）公式過去問・設問／小問別解答欄（自動仮分類）",
   "sourceAnswerUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/gmcbt8000000fabr-att/2018h30h_ap_pm_ans.pdf",
   "notes": "IPA公式解答例に記載の設問・空欄ラベルを分割した暫定構造です。解答欄種別は参考表示であり、公式CBTの入力方法／選択肢数／文字数制限は未確認です。全設問LLM採点、機械採点なし。自動抽出の区切りが不明な設問は汎用の解答欄に戻ります。",
@@ -19,118 +19,212 @@
           "parent": "s1",
           "id": "s1-1",
           "label": "設問1 a",
-          "prompt": "原本の「設問1 a」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "解答群から1つ選び、記号で答える。",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ア"
+          "reference": "ア",
+          "correct": [
+            "ア"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク",
+            "ケ",
+            "コ",
+            "サ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s1",
           "id": "s1-2",
           "label": "設問1 b",
-          "prompt": "原本の「設問1 b」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "解答群から1つ選び、記号で答える。",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ク"
+          "reference": "ク",
+          "correct": [
+            "ク"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク",
+            "ケ",
+            "コ",
+            "サ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s1",
           "id": "s1-3",
           "label": "設問1 c",
-          "prompt": "原本の「設問1 c」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "解答群から1つ選び、記号で答える。",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "サ"
+          "reference": "サ",
+          "correct": [
+            "サ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク",
+            "ケ",
+            "コ",
+            "サ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s1",
           "id": "s1-4",
           "label": "設問1 d",
-          "prompt": "原本の「設問1 d」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "解答群から1つ選び、記号で答える。",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "オ"
+          "reference": "オ",
+          "correct": [
+            "オ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク",
+            "ケ",
+            "コ",
+            "サ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2",
-          "prompt": "原本の「設問2」に対応する解答を入力してください。",
-          "type": "long",
+          "prompt": "指定字数以内で説明してください。",
+          "type": "short",
           "formatCandidate": "free_text_candidate",
           "verified": false,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "・特定の文字列に変更された拡張子のファイルが他のPC やサーバにないこと\n      ・最新のウイルス定義ファイルで,当該マルウェアが他に検出されないこと\n       ・他のPC やサーバでマルウェアによる警告メッセージが表示されないこと"
+          "reference": "・特定の文字列に変更された拡張子のファイルが他のPC やサーバにないこと\n      ・最新のウイルス定義ファイルで,当該マルウェアが他に検出されないこと\n       ・他のPC やサーバでマルウェアによる警告メッセージが表示されないこと",
+          "maxLength": 40,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s3",
           "id": "s3-1",
           "label": "設問3 (1)",
-          "prompt": "原本の「設問3 (1)」に対応する解答を入力してください。",
-          "type": "long",
+          "prompt": "指定字数以内で説明してください。",
+          "type": "short",
           "formatCandidate": "free_text_candidate",
           "verified": false,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "・ウイルス定義ファイルのバージョンが最新であること\n      ・ウイルス定義ファイルの更新日時が最新であること\n       ・社内LAN に接続し,手動でウイルス定義ファイルを更新したこと"
+          "reference": "・ウイルス定義ファイルのバージョンが最新であること\n      ・ウイルス定義ファイルの更新日時が最新であること\n       ・社内LAN に接続し,手動でウイルス定義ファイルを更新したこと",
+          "maxLength": 30,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s3",
           "id": "s3-2",
           "label": "設問3 (2)",
-          "prompt": "原本の「設問3 (2)」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "解答群から1つ選び、記号で答える。",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ウ"
+          "reference": "ウ",
+          "correct": [
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s4",
           "id": "s4-1",
           "label": "設問4 (1)",
-          "prompt": "原本の「設問4 (1)」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "解答群から1つ選び、記号で答える。",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ウ"
+          "reference": "ウ",
+          "correct": [
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s4",
           "id": "s4-2",
           "label": "設問4 (2)",
-          "prompt": "原本の「設問4 (2)」に対応する解答を入力してください。",
-          "type": "long",
+          "prompt": "指定字数以内で説明してください。",
+          "type": "short",
           "formatCandidate": "free_text_candidate",
           "verified": false,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "・バックアップの時だけ共有ディスク装置を接続する。\n       ・バックアップ時以外は社内LAN から切り離す。"
+          "reference": "・バックアップの時だけ共有ディスク装置を接続する。\n       ・バックアップ時以外は社内LAN から切り離す。",
+          "maxLength": 30,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         }
       ]
     },
@@ -691,13 +785,13 @@
           "id": "s2-1",
           "label": "設問2 d",
           "prompt": "原本の「設問2 d」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "見積依頼番号\n                                          順不同"
+          "reference": "見積依頼番号"
         },
         {
           "parent": "s2",
@@ -1317,7 +1411,7 @@
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "運営委員会の議事録                         順不同"
+          "reference": "運営委員会の議事録"
         },
         {
           "parent": "s5",

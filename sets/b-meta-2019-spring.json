@@ -946,13 +946,13 @@
           "id": "s2-2",
           "label": "設問2 (2) c",
           "prompt": "原本の「設問2 (2) c」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "choice_symbol_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "オ\n                                          順不同"
+          "reference": "オ"
         },
         {
           "parent": "s2",

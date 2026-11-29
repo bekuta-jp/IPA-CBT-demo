@@ -1060,13 +1060,13 @@
           "id": "s2-3",
           "label": "設問2 (3) b",
           "prompt": "原本の「設問2 (3) b」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
+          "type": "word",
+          "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "コスト\n                                           順不同"
+          "reference": "コスト"
         },
         {
           "parent": "s2",
