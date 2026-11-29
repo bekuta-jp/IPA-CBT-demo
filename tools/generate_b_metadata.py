@@ -21,7 +21,9 @@ CHOICE = set("アイウエオカキクケコサシスセソタチツテト")
 
 def clean_reference(reference: str) -> str:
     text = unicodedata.normalize("NFKC", str(reference or "")).replace("\r\n", "\n")
-    text = text.replace("\u3000", " ")\n    # \"順不同\" is an IPA grading note, not part of the answer itself.\n    text=re.sub(r'[ \\t]{6,}順不同(?=\\s|$)', '', text)
+    text = text.replace("\u3000", " ")
+    # IPA order-insensitive grading notation is not part of the answer.
+    text = re.sub(r'[ \t]{6,}順不同(?=\s|$)', '', text)
     # PDF page-number/footer material sometimes spills into a reference field.
     text = re.split(r"\n\s*\d+\s*/\s*\d+\s*\n", text, maxsplit=1)[0]
     text = re.split(r"\n\s*©\s*20\d\d", text, maxsplit=1)[0]
