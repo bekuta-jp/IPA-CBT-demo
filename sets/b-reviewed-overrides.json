@@ -1,7 +1,7 @@
 {
   "schemaVersion": "ap-b-reviewed-overrides-v1",
-  "basis": "IPA公式公開の該当午後問題冊子の問1の設問画像。2024秋は公式解答例PDFも照合。",
-  "scope": "原本画像で確認した設問のみ。文字数が示されない場合はmaxLengthVerifiedを付けない。shortの1行/複数行区別は暫定。",
+  "basis": "IPA公式公開の旧午後問題冊子・各回の問1の設問画像を目視確認。2024年秋期は公式解答例PDFも照合。",
+  "scope": "2016〜2025年の実施済み18回の問1で画像を直接照合。2025年春期の既存試験運用は別メタデータに保存。その他の設問は未検証のまま。",
   "sessions": {
     "ap-b-2016-spring": {
       "1": {
@@ -1072,6 +1072,829 @@
           "verified": false,
           "grading": "llm",
           "prompt": "指定字数以内で説明してください。"
+        }
+      }
+    },
+    "ap-b-2016-autumn": {
+      "1": {
+        "s1-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s1-2": {
+          "type": "multi",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア",
+            "イ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "reference": "ア、イ",
+          "prompt": "解答群から指定数を選び、記号で答える。"
+        },
+        "s2-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "イ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s3-1": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 25,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-2": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-3": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-4": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        }
+      }
+    },
+    "ap-b-2017-autumn": {
+      "1": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 4,
+          "maxLengthVerified": true,
+          "prompt": "4字以内で答える。"
+        },
+        "s1-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s1-3": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "エ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s1-4": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s1-5": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 35,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s2-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "イ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 10,
+          "maxLengthVerified": true,
+          "prompt": "10字以内で答える。"
+        }
+      }
+    },
+    "ap-b-2018-autumn": {
+      "1": {
+        "s1-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s1-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "キ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "エ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "カ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-5": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 15,
+          "maxLengthVerified": true,
+          "prompt": "15字以内で用語を答える。"
+        },
+        "s3-2": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        }
+      }
+    },
+    "ap-b-2019-spring": {
+      "1": {
+        "s1-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s1-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s1-3": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-3": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 20,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-1": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 25,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s4-1": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 35,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        }
+      }
+    },
+    "ap-b-2021-autumn": {
+      "1": {
+        "s1-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "カ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク",
+            "ケ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s1-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ク"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク",
+            "ケ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s1-3": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク",
+            "ケ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 10,
+          "maxLengthVerified": true,
+          "prompt": "10字以内で用語を答える。"
+        },
+        "s3-1": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-2": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 25,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-3": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        }
+      }
+    },
+    "ap-b-2022-spring": {
+      "1": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 5,
+          "maxLengthVerified": true,
+          "prompt": "5字以内で答える。"
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "allowedChars": "alphanumeric",
+          "maxLength": 3,
+          "maxLengthVerified": true,
+          "prompt": "アルファベット3字で答える。"
+        },
+        "s3-1": {
+          "type": "multi",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "イ",
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "reference": "イ、ウ",
+          "prompt": "解答群から指定数を選び、記号で答える。"
+        },
+        "s4-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 8,
+          "maxLengthVerified": true,
+          "prompt": "8字以内で用語を答える。"
+        },
+        "s4-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s4-3": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s4-4": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 15,
+          "maxLengthVerified": true,
+          "prompt": "本文の語句を用いて15字以内で答える。"
+        },
+        "s4-5": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "allowedChars": "alphanumeric",
+          "maxLength": 4,
+          "maxLengthVerified": true,
+          "prompt": "アルファベット4字で答える。"
+        }
+      }
+    },
+    "ap-b-2023-spring": {
+      "1": {
+        "s1-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "イ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s3-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "イ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s3-5": {
+          "type": "multi",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア",
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "reference": "ア、ウ",
+          "prompt": "解答群から指定数を選び、記号で答える。"
+        },
+        "s4-2": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 20,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        }
+      }
+    },
+    "ap-b-2023-autumn": {
+      "1": {
+        "s1-1": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s1-2": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s2-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "カ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-3": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "オ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-4": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-5": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "エ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-6": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 20,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        }
+      }
+    },
+    "ap-b-2024-spring": {
+      "1": {
+        "s1-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "イ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 6,
+          "maxLengthVerified": true,
+          "prompt": "6字以内で用語を答える。"
+        },
+        "s2-2": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 25,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-1": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 15,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-2": {
+          "type": "short",
+          "verified": false,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true,
+          "prompt": "指定字数以内で説明してください。"
+        },
+        "s3-3": {
+          "type": "multi",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア",
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ"
+          ],
+          "reference": "ア、ウ",
+          "prompt": "解答群から指定数を選び、記号で答える。"
+        },
+        "s4-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "correct": [
+            "ア"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s4-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 5,
+          "maxLengthVerified": true,
+          "prompt": "5字以内で用語を答える。"
         }
       }
     }
