@@ -21,7 +21,7 @@ CHOICE = set("アイウエオカキクケコサシスセソタチツテト")
 
 def clean_reference(reference: str) -> str:
     text = unicodedata.normalize("NFKC", str(reference or "")).replace("\r\n", "\n")
-    text = text.replace("\u3000", " ")
+    text = text.replace("\u3000", " ")\n    # \"順不同\" is an IPA grading note, not part of the answer itself.\n    text=re.sub(r'[ \\t]{6,}順不同(?=\\s|$)', '', text)
     # PDF page-number/footer material sometimes spills into a reference field.
     text = re.split(r"\n\s*\d+\s*/\s*\d+\s*\n", text, maxsplit=1)[0]
     text = re.split(r"\n\s*©\s*20\d\d", text, maxsplit=1)[0]
@@ -180,6 +180,8 @@ def sessions():
 def generate(root:Path)->dict:
     indexfile=root/'sets'/'b-index.json'
     index=json.loads(indexfile.read_text(encoding='utf-8'))
+    review=json.loads((root/'sets'/'b-reviewed-overrides.json').read_text(encoding='utf-8'))
+    assert review['schemaVersion']=='ap-b-reviewed-overrides-v1'
     byid={x['id']:x for x in index}
     expected=sessions()
     if len(expected)!=18 or len(index)!=19:
@@ -191,6 +193,29 @@ def generate(root:Path)->dict:
         entry=byid[id]
         data=json.loads((root/entry['file']).read_text(encoding='utf-8'))
         result=build_sidecar(data)
+        verified_set=review['sessions'].get(id,{})
+        if verified_set:
+            for question_no,fields in verified_set.items():
+                if question_no not in result['questions']:
+                    raise ValueError(f'Unknown reviewed question {id} {question_no}')
+                existing={x['id']:x for x in result['questions'][question_no]['fields']}
+                for field_id,updates in fields.items():
+                    if field_id not in existing:raise ValueError(f'Unknown reviewed field {id} {question_no} {field_id}')
+                    entry=existing[field_id]
+                    if updates.get('maxLengthVerified') and not 1<=updates.get('maxLength',0)<=1000:
+                        raise ValueError(f'Invalid reviewed limit {id} {field_id}')
+                    if updates.get('grading')=='exact':
+                        if updates.get('verified') is not True or updates.get('type') not in ('single','multi','dropdown','word'):
+                            raise ValueError(f'Unverified exact grading {id} {field_id}')
+                        if not updates.get('correct'):raise ValueError(f'Missing correct answer {id} {field_id}')
+                    if updates.get('type') in ('single','multi','dropdown'):
+                        options=updates.get('options',[])
+                        if len(options)<2:raise ValueError(f'Incomplete choice set {id} {field_id}')
+                        if updates.get('grading')=='exact' and not set(updates.get('correct',[]))<=set(options):
+                            raise ValueError(f'Answer not among choices {id} {field_id}')
+                    entry.update(updates)
+                    entry['reviewedSource']='IPA公開問題冊子の設問画像（問1）'
+            result['reviewStatus']='partially_verified'
         dest=root/'sets'/f'b-meta-{ss}.json'
         dest.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
         # Validate every group either has a safely split answer field or falls back.
