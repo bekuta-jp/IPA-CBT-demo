@@ -1,7 +1,7 @@
 {
   "schemaVersion": "ap-b-field-meta-v1",
   "setId": "ap-b-2025-spring",
-  "revision": "2026-11-29-q11-s3-verified",
+  "revision": "2026-11-29-all-exam-source-review",
   "title": "2025年春期 旧午後問題・設問/小問別解答欄（試験運用）",
   "sources": {
     "question": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_pm_qs.pdf",
@@ -592,11 +592,13 @@
           "id": "s1-1",
           "label": "設問1 (1)",
           "prompt": "公式問題冊子の設問1 (1)に対応する解答を入力してください。",
-          "type": "long",
+          "type": "short",
           "reference": "表2項番3のMACアドレスがプリンタのものと異なっていたから",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": true,
+          "maxLength": 35,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s1",
@@ -605,9 +607,10 @@
           "prompt": "公式問題冊子の設問1 (2) aに対応する解答を入力してください。",
           "type": "word",
           "reference": "192.168.1.21",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s1",
@@ -616,15 +619,19 @@
           "prompt": "公式問題冊子の設問1 (3)に対応する解答を入力してください。",
           "type": "single",
           "reference": "ウ",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "options": [
             "ア",
             "イ",
             "ウ",
             "エ"
-          ]
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s1",
@@ -745,11 +752,12 @@
           "id": "s1-1",
           "label": "設問1 a",
           "prompt": "公式問題冊子の設問1 aに対応する解答を入力してください。",
-          "type": "word",
+          "type": "long",
           "reference": "店舗エリア郵便番号",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s1",
@@ -1047,12 +1055,23 @@
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2 d",
-          "prompt": "公式問題冊子の設問2 dに対応する解答を入力してください。",
-          "type": "short",
+          "prompt": "表1の関係者から、出力機能を利用すべき関係者を全て選ぶ。",
+          "type": "multi",
           "reference": "運用担当者、開発担当者",
           "verified": true,
-          "grading": "llm",
-          "maxLengthVerified": false
+          "grading": "exact",
+          "maxLengthVerified": false,
+          "correct": [
+            "運用担当者",
+            "開発担当者"
+          ],
+          "options": [
+            "顧客",
+            "利用者",
+            "運用担当者",
+            "開発担当者"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s3",
@@ -1391,9 +1410,11 @@
           "prompt": "公式問題冊子の設問1 (1) aに対応する解答を入力してください。",
           "type": "word",
           "reference": "手作業",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": true,
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s1",
@@ -1402,9 +1423,11 @@
           "prompt": "公式問題冊子の設問1 (2) bに対応する解答を入力してください。",
           "type": "word",
           "reference": "入力コントロール",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": true,
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s2",
@@ -1413,9 +1436,11 @@
           "prompt": "公式問題冊子の設問2 (1) cに対応する解答を入力してください。",
           "type": "word",
           "reference": "勤務形態",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": true,
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s2",
@@ -1424,9 +1449,11 @@
           "prompt": "公式問題冊子の設問2 (2) dに対応する解答を入力してください。",
           "type": "word",
           "reference": "一定の組合せ",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": true,
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s3",
@@ -1440,7 +1467,7 @@
           "reference": "人事管理",
           "verified": true,
           "grading": "llm",
-          "reviewedSource": "IPA 2025年度春期 午後 問11・問題冊子67ページ：設問3 (1)〜(3)"
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s3",
@@ -1454,7 +1481,7 @@
           "reference": "従業員の職種の誤登録",
           "verified": true,
           "grading": "llm",
-          "reviewedSource": "IPA 2025年度春期 午後 問11・問題冊子67ページ：設問3 (1)〜(3)"
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s3",
@@ -1468,7 +1495,7 @@
           "reference": "X年3月末日",
           "verified": true,
           "grading": "llm",
-          "reviewedSource": "IPA 2025年度春期 午後 問11・問題冊子67ページ：設問3 (1)〜(3)"
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         }
       ]
     }
