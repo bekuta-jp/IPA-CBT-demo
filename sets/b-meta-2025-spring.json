@@ -1,7 +1,7 @@
 {
   "schemaVersion": "ap-b-field-meta-v1",
   "setId": "ap-b-2025-spring",
-  "revision": "2026-11-18-pilot1",
+  "revision": "2026-11-29-q11-s3-verified",
   "title": "2025年春期 旧午後問題・設問/小問別解答欄（試験運用）",
   "sources": {
     "question": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_pm_qs.pdf",
@@ -1380,7 +1380,8 @@
     "11": {
       "completeGroups": [
         "s1",
-        "s2"
+        "s2",
+        "s3"
       ],
       "fields": [
         {
@@ -1426,6 +1427,48 @@
           "verified": false,
           "grading": "llm",
           "maxLengthVerified": false
+        },
+        {
+          "parent": "s3",
+          "id": "s3-1",
+          "label": "設問3 (1) e",
+          "prompt": "本文の空欄eに入る適切な字句を5字以内で答えてください。",
+          "type": "word",
+          "maxLength": 5,
+          "maxLengthVerified": true,
+          "allowedChars": "any",
+          "reference": "人事管理",
+          "verified": true,
+          "grading": "llm",
+          "reviewedSource": "IPA 2025年度春期 午後 問11・問題冊子67ページ：設問3 (1)〜(3)"
+        },
+        {
+          "parent": "s3",
+          "id": "s3-2",
+          "label": "設問3 (2) f",
+          "prompt": "本文の空欄fに入る適切な字句を15字以内で答えてください。",
+          "type": "word",
+          "maxLength": 15,
+          "maxLengthVerified": true,
+          "allowedChars": "any",
+          "reference": "従業員の職種の誤登録",
+          "verified": true,
+          "grading": "llm",
+          "reviewedSource": "IPA 2025年度春期 午後 問11・問題冊子67ページ：設問3 (1)〜(3)"
+        },
+        {
+          "parent": "s3",
+          "id": "s3-3",
+          "label": "設問3 (3) g",
+          "prompt": "本文の空欄gに入る適切な字句を10字以内で答えてください。",
+          "type": "word",
+          "maxLength": 10,
+          "maxLengthVerified": true,
+          "allowedChars": "any",
+          "reference": "X年3月末日",
+          "verified": true,
+          "grading": "llm",
+          "reviewedSource": "IPA 2025年度春期 午後 問11・問題冊子67ページ：設問3 (1)〜(3)"
         }
       ]
     }
