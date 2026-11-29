@@ -1,0 +1,1946 @@
+{
+  "schemaVersion": "ap-b-ocr-evidence-v1",
+  "session": "2018-autumn",
+  "status": "OCR_DIAGNOSTIC_ONLY_NOT_VISUALLY_VERIFIED",
+  "questions": [
+    {
+      "number": 1,
+      "title": "情報セキュリティ",
+      "imageCount": 6,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q01-p01.webp",
+        "assets/ap-b-2018-autumn/q01-p02.webp",
+        "assets/ap-b-2018-autumn/q01-p03.webp",
+        "assets/ap-b-2018-autumn/q01-p04.webp",
+        "assets/ap-b-2018-autumn/q01-p05.webp",
+        "assets/ap-b-2018-autumn/q01-p06.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q01-p04.webp",
+          "text": "みを検討するように N さんに指示した。\n設問1 (脆弱性診断の実施] について, (1, 2に答えよ。\na 表 2 中の[| 。』 ]],[| b |に入れる適切な字句を解答群の中から\n選び, 記号で答えよ。\n解答群\nア ARP                4 IT資産管理\nウ UDP           <= XML\nオ インシデント管理         カ ウイルス\nキ セッション管理          ク ログ管理\n@ 表3中の[| < |] に入れる適切な字句を答えよ。\n設問2 (発見された脆弱性への対策の検討] について, Q)~13に答えよ。\nQ) 表 4 中の|  q |],[| 。 | に入れる適切な字句を解答群の中から\n選び, 記号で答えよ。\nees\nア MX    イ PTR    ウ SMTP   <= SPF\nオ 送信先   カ 送信元   キ ofthe   ク bier\n@ 表4 中の[| { |],| g | に入れる適切な字句を, 図 1 中の構成\n機器の名称で答えよ。\n@) 表 4 中の[| h |] に入れる適切なサイバー攻撃手法の名称を 15 字以内\nで答えよ。\n設問3 (中長期的な脆弱性対策] について, Q), 2に答えよ。\nQ) 表 5 中の下線1, 2の各対策に該当する項目として適切なものを解答群の\n中からそれぞれ選び, 記号で答えよ。\nfie\nア インシデント発生時の緊急対応体制を整備する。\nイ 公開されている脆弱性情報データベースを確認する。\nウ 実施すべきセキュリティ対策を定めて定期的に監査する。\nエ セキュリティ対策に関する予算を増額する。\nオ リスクグ分析を定期的に実施して対応計画を立案する。\n-7-\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3"
+          ],
+          "characterLimits": [
+            "15"
+          ],
+          "mentionsAllChoices": false,
+          "mentionsChoice": true,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q01-p05.webp",
+          "text": "12) 表5中の下練8について, 表3の項著 “Ks” で発見された騰表性への対策\nELT, ソフトウェアの企画 ・ 設計段階からセキュリティの専門家を参加きせ\nる狙いを 30 学以内で述べよ。\nーき8一\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q01-p06.webp",
+          "text": "[ メ モ 用 紙 J\n— >=\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 (1) a",
+            "type": "single",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": true,
+            "correct": [
+              "ウ"
+            ],
+            "reference": "ウ",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ",
+              "オ",
+              "カ",
+              "キ",
+              "ク"
+            ],
+            "parent": "s1",
+            "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 (1) b",
+            "type": "single",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": true,
+            "correct": [
+              "キ"
+            ],
+            "reference": "キ",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ",
+              "オ",
+              "カ",
+              "キ",
+              "ク"
+            ],
+            "parent": "s1",
+            "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+          },
+          {
+            "id": "s1-3",
+            "label": "設問1 (2) c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "診3",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2 (1) d",
+            "type": "single",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": true,
+            "correct": [
+              "エ"
+            ],
+            "reference": "エ",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ",
+              "オ",
+              "カ",
+              "キ",
+              "ク"
+            ],
+            "parent": "s2",
+            "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+          },
+          {
+            "id": "s2-2",
+            "label": "設問2 (1) e",
+            "type": "single",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": true,
+            "correct": [
+              "カ"
+            ],
+            "reference": "カ",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ",
+              "オ",
+              "カ",
+              "キ",
+              "ク"
+            ],
+            "parent": "s2",
+            "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+          },
+          {
+            "id": "s2-3",
+            "label": "設問2 (2) f",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "FW",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-4",
+            "label": "設問2 (2) g",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "Web サーバ",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-5",
+            "label": "設問2 (3) h",
+            "type": "word",
+            "maxLength": 15,
+            "maxLengthVerified": true,
+            "verified": true,
+            "correct": null,
+            "reference": "SQL インジェクション",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+          },
+          {
+            "id": "s3-1-underline1",
+            "label": "設問3 (1) 下線①",
+            "type": "single",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": true,
+            "correct": [
+              "イ"
+            ],
+            "reference": "イ",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ",
+              "オ"
+            ],
+            "parent": "s3",
+            "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+          },
+          {
+            "id": "s3-1-underline2",
+            "label": "設問3 (1) 下線②",
+            "type": "single",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": true,
+            "correct": [
+              "ウ"
+            ],
+            "reference": "ウ",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ",
+              "オ"
+            ],
+            "parent": "s3",
+            "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+          },
+          {
+            "id": "s3-2",
+            "label": "設問3 (2)",
+            "type": "short",
+            "maxLength": 30,
+            "maxLengthVerified": true,
+            "verified": false,
+            "correct": null,
+            "reference": "たい      危殆化していない暗号化通信方式を採用するため",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 2,
+      "title": "経営戦略",
+      "imageCount": 6,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q02-p01.webp",
+        "assets/ap-b-2018-autumn/q02-p02.webp",
+        "assets/ap-b-2018-autumn/q02-p03.webp",
+        "assets/ap-b-2018-autumn/q02-p04.webp",
+        "assets/ap-b-2018-autumn/q02-p05.webp",
+        "assets/ap-b-2018-autumn/q02-p06.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q02-p04.webp",
+          "text": "・主要因 \"市場で仕入れている\" について, 農家と契約し, 食材を直送してもらうこ\n\nとによって, 仕入れの時間を減らして, 仕込みの時間を増やす。\n\n・主要因 “十分な教育をしていない\" について, アルバイトを雇用したときに活用す\n\nる教育用のマニュアルを作成する。\n\n〔その他の問題の改善策)\n\nS 氏は, 来店客へのアンケートの結果から, “来店客の待ち時間が長い問題\" 以外\nにも, 利益改善に向けて重要だと思える問題を特定し, 次の改善策を立てた。また,\n仕入先として予定している農家と交渉した結果, 食材をたくさん仕入れると, 仕入単\n価を下げる契約が可能なことが分かったので, この方法も活用したいと考えた。\n\n・メニューに写真やおすすめする理由を入れて, 来店客が料理を選びやすいようにす\n\nる。\n\n・@2来店客にも契約農家, 生産方法などが分かるようにして, 顧客満足度を高める。\n・スタンプカードの不便さを解消するために, 既存の情報システムを活用して,\n・3ハンバーグステーキと野菜サラダをセットにしたおすすめ料理を紹介し, セット\n\n料理がより多く売れるようにする。\n〔ランチ営業の検討]\n\n仕入れに掛かる時間の短縮によって, ランチ営業の時間も取れるので, S 氏は, ラ\nンチ営業の開始を判断するために, 収益見込みを確認した。ランチ営業の開始に伴っ\nて, R 店の固定費が増加することはない。 そこで, 固定費の総額を, ディナー営業と\nランチ営業に売上高で配農し, ランチ営業の 1 か月の収益見込みを表 1 のとおり作\n成した。\n\n表1 ランチ営業の収益見込み\n単位 千円月\n——\npiew | 150|\n[利益 。。 <8\nー 13 一\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q02-p05.webp",
+          "text": "   ランチ営業の収益見込みでは, 利益がマイナスとなった。 しかし, 今後ランチ営業\nで見込みどおりの売上高しか得られなかったとしても表 1 において, | {j | こ\nとから, S 氏は, ランチ営業を始めることにした。\n\n設問1 図1中の| 。 |~L c |に入れる適切な字名を, tntnis $y\n\n内で述べよ。\n設問2 (\"来店客の待ち時間が長い問題\" の改善策] について, (1, 12に答えよ。\nQ) Batol q | に入れる適切な字句を, 10字以内で答えよ。\n12) 本文中の下線1を実施した後, 料理品目を追加する場合に, 考慮すべきこ\nとは何か。 15 字以内で述べよ。\n設問3 その他の問題の改善儲) について, 1)ー13に答えよ。\nQ1) 本文中の下線@のことを何というか。適切な字句を解答群の中から選び,\n記号で答えよ。\nABBE\nア アクセシビリティ      イ エンプロイヤビリティ\nウ トレーサビリティ      エ コーザビゼリティ\n12) 本文中の| ce | に入れる適切な字句を, 30字以内で述べよ。\n3) 本文中の下線@によって利益が改善する理由を, 売上の増加以外に, 30 字\n以内で述べよ。\n設問4 〔ランチ営業の検討]について, 本文中の| f |] に入れる, ランチ党業\nを始めることにした理由を解答群の中から選び, 記号で答えよ。\nAeA RY\nア “売上高一固定費\" がプラスである\nイ “FEM BOHR\" がプラスである\nウ “変動費一固定費\" がプラスである\nae 一\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3",
+            "設問4"
+          ],
+          "characterLimits": [
+            "10",
+            "15",
+            "30",
+            "30"
+          ],
+          "mentionsAllChoices": false,
+          "mentionsChoice": true,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q02-p06.webp",
+          "text": "(Cs モ 用 紙 J\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3",
+          "s4"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 a",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "多額の解約手数料が掛かる",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 b",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "客席の数を増やせない",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-3",
+            "label": "設問1 c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "店舗の増改築は難しい",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2 (1) d",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "売上金額の累積",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-2",
+            "label": "設問2 (2)",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "最適な品目数を維持する。",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3 (1)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "ウ",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-2",
+            "label": "設問3 (2) e",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "携帯アプリにスタンプカードの代替機能をもたせる",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-3",
+            "label": "設問3 (3)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "食材の仕入量が増え,仕入単価を下げられるから",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-1",
+            "label": "設問4 f",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "イ",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 3,
+      "title": "プログラミング",
+      "imageCount": 4,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q03-p01.webp",
+        "assets/ap-b-2018-autumn/q03-p02.webp",
+        "assets/ap-b-2018-autumn/q03-p03.webp",
+        "assets/ap-b-2018-autumn/q03-p04.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q03-p02.webp",
+          "text": "ウェーブレット木は, 次の(1)~313の手順で構築する。\n\n1) 根 (深さ0) を生成し, 文字列Pを対応付ける。\n\n2) ノードに対応する文字列の各文字を表す符号に対して, ノードの深さに応じて\n決まるビット位置のビットの値を取り出し, 文字の並びと同じ順番で並べてビット\n列として構成したものをキー値としてノードに登録する。ここで, ノードの深さに\n応じて決まるビット位置は, “AMS (深さ十1) 番目\" とする。\n\nノードが根の場合は, ビット位置は左から (0+1=1) 番目となるので, 2 に\n示すように, 文字列 P “CTCGAGAGTA” に対応する根のキー値はピット列\n0101010110 となる。\n\nC T C GAGA G T A\n\nfol1 Gla fol: Glo [lo Glo [mo Glo Gh (do\n\nりすすすすすすす1\n\n0   1   0   1   0   1   0   1   1   0\n図2 根のキー値\n\n(3) キー値のビット列を左から 1 ビピットずつ順番に見ていき, キー値の元になった\n文字列から, そのビットに対応する文字を, ビットの値が 0 の場合とビットの値\nが 1 の場合とで分けて取り出し, それぞれの文字を順番に並べて新たな文字列を\n作成する。\n\n文字列 P に対応する根のキー値の場合は, ビットの値が 0 の場合の文字列とし\nて “CCAAA\" を取り出し, ピットの値が1 の場合の文字列として “| イィ |\"\nを取り出す。\n\nビットの値が 0 の場合に取り出した文字列内の文字が 2 種類以上の場合は, そ\nの文字列に対応する新たなノードを生成して, 左の子ノードとする。 取り出した文\n字列内の文字が 1 種類の場合は, 新たなノードは生成しない。\n\nビットの値が 1 の場合に取り出した文字列内の文字が 2 種類以上の場合は, そ\nの文字列に対応する新たなノードを生成して, 右の子ノードとする。 取り出した文\n字列内の文字が 1 種類の場合は, 新たなノードは生成しない。\n\n生成した子ノードに対して, 2), (33)の処理を繰り返す。新たなノードが生成さ\nれなかった場合は, 処理を終了する。\n\nー 17 一\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q03-p03.webp",
+          "text": "【文字の出現回数を数える操作]〕\n文字列 P 全体での文字 C(王01)の出現回数は, KROQ), (2の手順で求める。\n\nQQ) 文字 C の符号の左から 1 番目のビットの値は 0 なので, 文字Cは根から左の子\nノードに振り分けられる。左の子ノードに振り分けられる文字の個数は, 根のキー\n値の 0 の個数に等しく, [ ウ |でぁる。\n\n(12) 文字 C の符号の左から 2 番目のビットの値は 1 である。(1)で振り分けられた左\nの子ノードのキー値の 1 の個数は 2 で, このノードは葉であるので, これが文字\n列 P 全体での文字C の出現回数となる。\n\n〔文字の出現回数を数えるプログラム]〕\n与えられた文字列 Q 内に含まれる文字の種類の個数をとするとき, あらかじめ\n\n生成したウェーブレット木を用いて, 与えられた文字列内で指定した文字の出現回数\n\nを数えるプログラムを考える。 ウェーブレット木の各ノードを表す構造体 Node を表\n\n1 に示す。左の子ノード, 又は右の子ノードがない場合は, それぞれ, left, right に\n\nは NULL を格納する。\n\n表1 各ノードを表す構造体 Node\nMEA Q に対応して生成したウツウェーブレット木の根へのポインタを root とする。\n文字列 Q 内に存在する一つの文字 (以下, 対象文字という) をビット列に符号化し\n\nて, 整数 (0てo一1) に変換したものを r とする。\nこのとき, 文字列 Q の 1 文字目から m 文字目までの部分文字列で, 対象文字の出\n\n現回数を数える関数 rank(root, m,r) のプログラムを図 3 に示す。\n文字の符号化に必要な最小のビット数は, 大域変数 DEPTH に格納されているもの\n\nとする。\n\nー 18 -\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q03-p04.webp",
+          "text": "function rank(root, m, r)\nnodep < root\ndで1   // 符号中の左からのビット位置の初期化\nneo   // 検索対象の文字列の長さの初期化\nwhile( nodep がNULL でない )\ncount で0\n// r に対応するビット列の左からd番目のビット位置のビットの値をbに格納\nxて(1を左に| エ | ビットシフトした値 )\nx (xam[ ォ ])   // and はビットごとの論理積\nbe (x を右に| エ | ビットシフトした値 )  //bは0か1の値\nfor (i を1 から n まで1 ずつ増やす)\nif ( b が nodep.key DADS i 番目のビット位置のビットの値と等しい)\ncount < count + 1\nendif\nendfor\nif(bが[| カヵ ] と等しい)\nnodep ぐ nodep. left\nelse\nnodep で nodep.right\nendif\n・ー\ndd+1\nend while\nreturn n\nend function\n図3 関数rank のプログラム\n[ウェーブレット木の評価]\n文字列 Q が与えられたとき, 文字列 Q の長さを N, 文字の種類の個数を 0とする。\nここで, 議論を簡潔にするために oは2 以上の 2 のべき乗とする。\n文字列 Q が与えられたときのウェーブレット木の構築時間は, 文字ごとに\nlog(| ク |)か所のノードで操作を行い, 各ノードでの操作は定数時間で行うこ\nとができるので, 合計で0( x log| ク |)でぁる。\n構築されたウェーブレット木が保持するキー値のビット列の長さの総和は,\n[し ュ |でぁs。\n設問1 図 1 中の[| ア | ,図1 及び本文中の| イ | に入れる適切な字句\nを答えよ。\n設問2 本文中の| ウ | に入れる適切な字句を答えよ。\n設問3 図3中の[| エ |~| キ |] に入れる適切な字句を答えよ。\n設問4 本文中の[| ク | ~| コ |] に入れる適切な字句を答えよ。\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3",
+            "設問4"
+          ],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3",
+          "s4"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 ア",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "10001",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 イ",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "TGGGT",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2 ウ",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "5",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3 エ",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "DEPTH-d",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-2",
+            "label": "設問3 オ",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "r",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-3",
+            "label": "設問3 カ",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "0",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-4",
+            "label": "設問3 キ",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "count",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-1",
+            "label": "設問4 ク",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "σ",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-2",
+            "label": "設問4 ケ",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "N",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-3",
+            "label": "設問4 コ",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "N log2(σ)",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 4,
+      "title": "システムアーキテクチャ",
+      "imageCount": 6,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q04-p01.webp",
+        "assets/ap-b-2018-autumn/q04-p02.webp",
+        "assets/ap-b-2018-autumn/q04-p03.webp",
+        "assets/ap-b-2018-autumn/q04-p04.webp",
+        "assets/ap-b-2018-autumn/q04-p05.webp",
+        "assets/ap-b-2018-autumn/q04-p06.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q04-p04.webp",
+          "text": "T さんは, ボトルネックとなったリソースを特定して適切な対策を講じることによ\nって, ジョブ(B)を目標処理時間内に完了させることができた。\n〔スケールアウトの計画〕\n今後は POS データの購入元を増やし, 分析精度を高めることを検討している。1\n年後には取り扱う POS データの件数を現在の 10 億件ノ週から 30 億件プ週に増大さ\nせることが目標である。処理対象のデータ件数が増えると一部のジョブが目標処理時\n間内に完了しなくなる懸念があるので, 並列分散処理基盤のスレープサーバの増設\n(以下 スケールアウトという) を計画しておくことになった。性能テストにおいて\nMALE, POS データの件数と処理時間の関係, 及び多重度と処理時間の関係を図 3\nに示す。T さんは, 1 年後のスケールアウトに向けて予算を確保するために, 図 3 を\n基に追加が必要となるスレーブサーバの台数を試算した。\nPOSデータの件数と処理時間の関係               多重度と処理時間の関係\n(時間)      (多重度が9の場合)            (時間) (POSデータの件数が10 億件の場合)\n| mw 38    06. a      od 290- =     a0\n0.0   0 ーー ーー     00          ーー 65\n2    4    6    8   10 (億件)         1        3        9 (多重度)\n凡例 一ユ一ジョブ(A) 8 ジョブ(B) --ペてー ジョブ(C) ...*... ジョブ(D)\n図3 性能テストにおいて調査した性能特性\n1 年後に POS データの件数が 3 倍になること, 及び図 3 の POS データの件数と処\n理時間の関係におけるジョブ(4)~て(C)の傾向から, 1 年後の並列分散処理基盤に要求\nされるスループットは現行の並列分散処理基盤の 3 倍と推定される。 処理時間が\nPOS データの件数に依存しないジョブ(1D)はスケールアウトにおいて考慮する必要が\nない。 図 3 の多重度と処理時間の関係から, スケールアウトにおいて考慮する必要\nがあるジョブのうち, 多重度を増やしても処理時間が最も短縮されにくいジョブはジ\nョブ(A)である。多重度を 3 倍にした場合, ジョブ(A)におけるスループットは 2 HL\nー 23 一\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q04-p05.webp",
+          "text": "なる。並列分散処理基盤のスループットを 3 億にするために最低限必要な多重度は,\n現行の並列分散処理基盤の[| b | 倍にあたる[| c | である。したがって,\n1 年後までに少なくとも|  q | 台のスレープサーバを追加する必要がある。\n設問1 [並列分散処理基盤のシステム構成】 について, (11, 2に答えよ。\n(1) 図1のシステム構成での多重度の上限を答えよ。\n(2) 本文中の下線1について, どのようなリスクを指摘されたか。30 字以内で\n述べよ。\n設問2 (POS データ集計・分析システムのジョブ構成】について, 1, (2に答えよ。\na 表1中の[|  』 |] に入れる適切な字句を答えよ。\n(2) 並列分散処理を行わない場合と比較して, 並列分散処理を行う場合のスル\nープットの変化の比率が最も大きくなると見込めるジョブの記号を答えよ。\n設問3 性能テスト〕] について, (0), 2122)に答えよ。\n(1) 本文中の下線2が発生した際にボトルネックとなった原因を, 図 2 中の各\nサーバのリソース使用状況から判断して答えよ。\n2) ボトルネックの解消に有効な対策を解答群の中から二つ選び, 記号で答え\nde\n解答群\nア スレープブサーバの CPU を物理コア数が多いモデルに換装する。\nイ スレーブサーバのローカルストレージを高速なモデルに換装する。\nウ スレーブサーバを増設し, 1 台当たりで同時実行するタスク数を減らす。\nエ 分散ファイルシステムのブロックサイズを 64M バイトに変更する。\nA マスタサーバのメモリを増設する。\n設問4 〔スケールアウトの計画] について, 本文中の[ b ]~[La ]に\n入れる適切な数値を答えよ。 | c |,| q | の数値は小数点以下を切\nり上げて, 整数で答えよ。ここで, 各ジョブの目標処理時間は変更しないものと\nし, 3 における処理時間の変化の比率は, 測定範囲外においても測定範囲内\nとほぼ等しくなることを前提とする。また, ボトルネックを解消するために講じ\nた対策によって, 多重度やスレーブサーバの人台数は変化していないものとする。\nー 24 一\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3",
+            "設問4"
+          ],
+          "characterLimits": [
+            "30"
+          ],
+          "mentionsAllChoices": false,
+          "mentionsChoice": true,
+          "mentionsNumeric": true
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q04-p06.webp",
+          "text": "( メ モ 用 紙 〕\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3",
+          "s4"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 (1)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "9",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 (2)",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "マスタサーバが冗長化されておらず,単一障害点である。",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2 (1) a",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "商品別",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-2",
+            "label": "設問2 (2)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "(C)",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3 (1)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "スレーブサーバのディスクI/O 速度",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-2",
+            "label": "設問3 (2)",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "イ,ウ",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-1",
+            "label": "設問4 b",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "4.5(5.7,6,6.75,3log23 も可)",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-2",
+            "label": "設問4 c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "41(52,54,61 も可)",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-3",
+            "label": "設問4 d",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "11(15,18 も可)",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 5,
+      "title": "ネットワーク",
+      "imageCount": 4,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q05-p01.webp",
+        "assets/ap-b-2018-autumn/q05-p02.webp",
+        "assets/ap-b-2018-autumn/q05-p03.webp",
+        "assets/ap-b-2018-autumn/q05-p04.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q05-p02.webp",
+          "text": "(LB IZ ES Web サーバの負荷分散の動作〕\n\nLB は, 各部署の PC から Web サーバに対するアクセスをラウンドロビピアン方式で\nWeb サーバ 1~3 に分散して接続する。LB を利用することによって, Web サーバ 1\n台で運用した場合と比較して, 応答性能と可用性の向上を実現している。\n\nWeb ブラウザで Web 業務システムの URL を指定してアクセスすると, LB は,\nWeb サーバを一つ選択して, 当該サーバ宛てにパケットを送出する。例えば, Web\nサーバ 2 が選択された場合, LB はパケットの送信元の TP アドレスを[|  。 |,\n送信先の IP アドレスを|  b | に置き換えてパケットを送出する。\n\nまた LB は, ping コマンドを用いたヘルスチェック機能を有しており, ping コマン\nドに対して応答しなかった Web サーバへのアクセスを停止する。\n\n〔不具合事象の発生〕\n\nある日, Web 業務システムの定期保守作業において, 販売管理機能のプログラム\nをバージョンアップしたところ, 応答時間が急に遅くなり, Web プラウザにエラー\nが表示される, という報告が営業部から情報システム課に多く寄せられた。\n\n〔不具合事象の切分け〕\n\n営業部の多くの PC で同様な事象が発生していたので, E さんは PC が原因ではな\nいと考え, PC と Web サーバ間の通信に不具合が発生したと考えた。\n\nE さんは, 営業部の PC を利用して, 原因の切分けを行った。確認項目と確認結果\nを表 1 に示す。\n\nー 27 一\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q05-p03.webp",
+          "text": "表1 確認項目と確認結果\n              確認項目                            確認結果\n\nPC から LB への ping テストの結果は良好 | ping テストの結果は全て良好だった。\n\nか。また, LB PS Web サーバ 1~3 への\n\nping テストの結果は良好か。\n\nL2SW, L3SW, LB の各システムログファ | 問題となるメッセージはなかった。\n\nイルに問題となるメッセージがあるか。\n\n3 | pcで コマンドを用いた, 社内 | 名前解決テストの結果は良好だった。\n\nDNS サーバの名前解決テストの結果は良好\n\nか。\n\nWeb サーバ 1へ3 の HTTP 通信ログファイ | Web プラウザにエラーが表示されたときの\n\nルに問題となるメッセージがあるか。          Web サーバと PC 聞における HTTP 通信メ\nッセージそのものが存在しなかった。その\nとき以外のメッセージには, 問題となるメ\nッセージはなかった。\n\nWeb サーバ 1~3 への同時アクセス数が設 | 同時アクセス数は設定最大値以内であるこ\n\n定最大値を超えていないか。              とを通信ログから確認できた。\n\nWeb サーバ 1て3 のシステムログファイル | Web サーバから DB サーバへのアクセスエ\n\nに問題となるメッセージがあるか。         ラーメッセージ, 及び TCP ポートが確保\nできないという内容のエラーメッセージが\nあった。\n\n7 | DB サーバのシステムログファイルに問題 | 問題となるメッセージはなかった。\n\nとなるメッセージがあるか。\n\nFE さんはここまでの調査結果を整理して, 今回の不具合の原因として想定される被\n疑箇所について次のような仮説を立てた。\n\n項番 1 と 2 の結果から, PC と Web サーバュー3 の間の TP 層のネットワーク通信に\nは問題がない。 また, 項番 3 の結果から, Web 業務システムの URL に対する名前解\n決にも問題はない。項番 4 と 6 の結果から, 1特定の Web 画面を表示するときだけ,\nWeb ブラウザで HTTP 通信がタイムアウトとなり, タイムアウトエラーを表示して\nいると考えた。\n\nE さんは, ネットワーク通信の不具合についての仮説に対する確認テストを行うた\nめに, Web 業務システムを開発した F 社のテスト環境を利用して不具合を再現させ,\nネットワークモニタとシステムリソースモニタを利用して状況を詳細に調べたところ,\nWeb サーバ 1~3 で利用可能な TCP ポートが一時的に枯潟する事象が発生している\nことが分かった。\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": true,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q05-p04.webp",
+          "text": "F 社から, Web サーバ 1~3 での利用可能な TCP ポート数の増加, 2Web サーバ 1\n~3 での TCP コネクションが閉じるまでの猫予状態である TIME_WAIT 状態のタイ\nムアウト値の短縮, 及び販売管理機能のプログラムの実行環境において Web サーバ\nから DB サーバへの通信時の TCP ポート再利用について, E さんは改善項目の回答\nをもらっつた。\n\n〔改善すべき問題点〕\n\nE さんは, 不具合の修正が終わった後に, 不具合の切分け作業の問題点を考えた。\n@Web サーバ 1~3 や L3SW, LB のそれぞれに記録されたログメッセージの対応関係\nの特定を推測に頼らざるを得ず難しかった。また, Web サーバで通信ログを調べる\n際に4送信元の PC がすぐに特定できなかった。\n\nE さんは, ネットワーク運用の観点から改善策の検討を進めた。\n\n設問1 本文中の[  』 |,| b |] に入れる適切なTPアドレスを答えよ。\n設問2 (不具合事象の切分け) について, 1~(3)に答えよ。\n@ 表1中の| < |] に入れる適切な字句を答えよ。\n(2) 本文中の下線やについて, 具体的にどのような不具合が生じていると考え\nたかを 30 字以内で述べよ。\n(3) 本文中の下線2によって得られる改善の効果を 35 字以内で述べよ。\n設問3 改善すべき問題点) について, (1), (2)に答えよ。\n(1) 本文中の下線3について, 適切な解決方法を解答群の中から選び, 記号で\n答えよ。\n解答群\nア NTP による時刻同期機能を導入する。\nイ ウイルス対策ソフトを導入する。\nウ 各和機器で取得したログファイルを個々に確認する。\nエエ 各機器のデバッグログも表示されるようにする。\n(2) 本文中の下線@について, 送信元の PC をすぐに特定できない理由を 25 字\n以内で述べよ。\nー 29 一\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3"
+          ],
+          "characterLimits": [
+            "30",
+            "35",
+            "25"
+          ],
+          "mentionsAllChoices": false,
+          "mentionsChoice": true,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 a",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "172.16.10.5",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 b",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "172.16.10.12",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2 (1) c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "nslookup 又は  dig",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-2",
+            "label": "設問2 (2)",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "Web サーバからDB サーバへのアクセスがエラーとなった。",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-3",
+            "label": "設問2 (3)",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "Web サーバ1~3 で再利用できるTCP ポート数を増やせること",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3 (1)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "ア",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-2",
+            "label": "設問3 (2)",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "送信元のIP アドレスはLB のものになるから",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 6,
+      "title": "データベース",
+      "imageCount": 4,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q06-p01.webp",
+        "assets/ap-b-2018-autumn/q06-p02.webp",
+        "assets/ap-b-2018-autumn/q06-p03.webp",
+        "assets/ap-b-2018-autumn/q06-p04.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q06-p02.webp",
+          "text": "に, E-R 図を図 1 に, 入室に関する主なユースケースを表 3 に示す。\n表2 入室管理システムで利用する主な表\n| 室 | 実表 |室D宣名 。 。 《〈《6 |\n注記 ビュー表 “入室管理用社員\" は, 表1の実表 “HA” から入室管理システム用に社員 DD,\n氏名, 勤務区分を射早したビュー表である。\n凡例\nーー : 1対1\n<> : 多対多\n図1 入室管理システムの E-R図 (関連は未記入)\n表3 入室管理システムの入室に関する主なユースケース\n入室申請      入室希望社員について, 所属する組織の組織長が入室管理システムの管理者\nに申請書を提出する。申請書には, 申請者 (組織長の氏名)、入宰希望社員\nの社員 ID, RA, 入室する室名, 入室許可開始年月日と入室許可終了年月\n日, 入室の目的を記入する。\n入室許可登録   管理者は, 申請書が届いたら, 入室管理システムの入室許可登録画面で入室\n希望社員の社員 ID を入力し, 表示された氏名が正しいこと, 勤務区分が在\n職中であること, 及び申請書の入室の目的が適切であることを確認して, 問\n題がなければ入室を許可する。 許可すると申請内容が実表“入室許可\"に登\n録される。既に実表 “入室許可\"に同じ社員 ID, 室 ID, 入室許可開始年月\n日の行が存在する場合は, 入室許可終了年月日を更新する。\n入室       室の前に設置されているカードリーダに社員証をかざすと, 社員証から社員\nID を読み取る。実表 “入室許可\" で入室可否をチェックして, 入室が許可さ\nれていれば, ドアを開錠し, 実表“入退室ログ\" に入退室区分が入室\",\n許可区分が \"OK'′ で記録する。入室が許可されていなければ, ドアを開錠\nty, BR “入退室ログ\" に入退室区分が \"入室', 許可区分が \"NG' で記\n録する。\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q06-p03.webp",
+          "text": "表 3 のユースケース “入室\"で, 入室可否をチェックし, 否の場合は 0 を, TO\n場合は 1 以上を返す SQL 文を図 2 に示す。ここで, “MLA ID” は指定された社員 ID\nを格納する埋込み変数, “:室 TID” は指定された室 ID を格納する埋込み変数, “:今日\"\nは SQL 文実行時の現在日付を格納する埋込み変数である。また, ROOM は入室管理\nシステムのスキーマ名で, 表は“スキーマ名.表名\" で表記する。\n\nAND 室ID = : ID\nAND 入室許可開始年月日 ぐ= :今日\nAND 入室許可終了年月日 >= :今日\n図2 入室可否をチェックするSOL文\n\n[各社内システムの RDBMS ユーザ)\n社内システムごとにデータベース管理者 (以下, DBA という) が存在する。DBA\n\nは表の所有者であり, 他のユーザに対して, 自分が所有する表へのアクセス権限を付\n\n与することができる。DBA は, 各社内システムのアプリケーションプログラム (以\n\n下, AP という) が表のデータにアクセスすることができるように AP 用のユーザに\n\n対して, 適切な権限を付与する。各社内システムのスキーマ名と, DBA 用, AP 用の\n\nRDBMS ユーザ名を表 4 に示す。\n\n表4 各社内システムのスキーマ名と RDBMS ユーザ名 (抜粋)\nIAwzzz2 |mm [appa [RAP\nWWmizステム |sooM |moowpgA |soowam\n\n(RDBMS の表のアクセス権限に関する主な仕様〕\n使用している RDBMS の表のアクセス権限に関する主な仕様を(11), (22)に示す。\n\n(1) 表のデータに対して, 所有者以外のユーザが参照, 挿入, 更新及び削除を行う\nためには, 表に対して対応するアクセス権限 (SELECT, INSERT, UPDATE 及び\nDELETE の各権限) を所有者から付与してもらう必要がある。\n\n(2) ビュー表にアクセスする場合, そのビュー表が参照する表のアクセス権限は不\n要である。\n\nー 32 一\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q06-p04.webp",
+          "text": "〔入室管理システム用の社員ピュー表)\n表 2 のビュー表 “入室管理用社員” を定義する SQL 文を図 3 に示す。\nCREATE VIEW HR.入室管理用社員 (社員ID, 氏名, 勤務区分) AS\nSELECT 社員 ID, 氏名, 勤務区分FROM HR.社員\n図3 ビュー表 “入室管理用社員\"を定義する SQL xX\nこのビュー表を入室管理システムの AP が参照だけできるように権限を付与する\nSQL 文を図 4 に示す。\nしュ1 1L』 ee 。・]\n図4 ビュー表 “入室管理用社員\"を参照するための権限を付与する SOL X\n(入室申請時の確認の強化】\n管理者は, “申請者が入室希望社員の組織長であること\"を確認することになった。\nそのため, ビュー表 “入室管理用社員\"に組織長の氏名が必要となり, 図 5 に示す\nSQL 文に変更した。\nCREATE VIEW HR.入室管理用社員 (社員ID, 氏名, 勤務区分, 組織長氏名) AS\nSELECT T1.社員 ID, T1.氏名, T1.勤務区分, T2.氏名\nFROM HR.社員 T1, HR.社員 T2, HR.組織 TS\n図5 変更したビュー表 “入室管理用社員” を定義する SX\n設問1 図1に適切ながエンティティ間の関連を記入し, E-R 図を完成させよ。図1の凡\nPIM =.\n設問2 表2に示した実表 “入室許可\" における, 主キーを答えよ。\n設問3 図2中の|  a |] に入れる適切な字句を答えよ。\n設問4 ビュー表“入室管理用社員\" について, Q1), 2に答えよ。\na) 図4中の[| b | ~| ec | に入れる適切な字句を答えよ。\nなお, 表は“スキーマ名.表名\"で表記すること。\n(2) ビュー表を参照する権限を付与する SQL 文を実行するユーザ名を答えよ。\nBAS 図5中の| { | に入れる適切な式を答えよ。\nーー 33 ーー\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3",
+            "設問4"
+          ],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1",
+            "type": "long",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "入室管理用社員               入室許可\n\n\n\n             室                 入退室ログ",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "社員ID, 室ID, 入室許可開始年月日",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3 a",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "COUNT(*)",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-1",
+            "label": "設問4 (1) b",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "GRANT",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-2",
+            "label": "設問4 (1) c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "SELECT",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-3",
+            "label": "設問4 (1) d",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "HR.入室管理用社員",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-4",
+            "label": "設問4 (1) e",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "ROOM_AP",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-5",
+            "label": "設問4 (2)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "HR_DBA",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s5-1",
+            "label": "設問5 f",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "T1.所属組織ID = T3.組織ID AND T3.組織長の社員ID = T2.社員ID",
+            "options": null,
+            "parent": "s5",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 7,
+      "title": "組込みシステム",
+      "imageCount": 6,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q07-p01.webp",
+        "assets/ap-b-2018-autumn/q07-p02.webp",
+        "assets/ap-b-2018-autumn/q07-p03.webp",
+        "assets/ap-b-2018-autumn/q07-p04.webp",
+        "assets/ap-b-2018-autumn/q07-p05.webp",
+        "assets/ap-b-2018-autumn/q07-p06.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q07-p04.webp",
+          "text": "N\n<< 開錠許可\n2施錠する\nYes\n  aE RET\n                      —\n通知\n           wawemarrs\nBAB\n1施錠する\n図3 制御部のプログラムの処理フロー\n〔不具合の発生〕\n電子扉システムの動作をテストしていたところ, 扉を開けたまま t秒経過しても\n警告音が鳴動しない不具合が, 図3の“1施錠する\"を処理した後に発生した。\nなお, 不具合が発生したときに, 入退室カードの情報は正しく読み込まれており,\nLAN 及びサーバに問題はなく, ハードウェア及びソフトウェアは通常の処理をして\nいた。\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q07-p05.webp",
+          "text": "設問1 制御部とサーバ間の通信) について, 本文中の[ a |],[ b ]\nに入れる適切な字句を, 本文中の字句を用いて答えよ。\n設問2 [制御部のプログラムの処理) について, 111て3) に答えよ。\nQ) 図3 中の| c |] に入れる適切な処理を, 本文中の字句を用いて答えよ。\n@ 図3中の[| d |,| < | に入れる適切な処理を, 解答群の中から\n選び, 記号で答えよ。\n解答群\nアーイベント待ち     4 開錠する          ウ 施錠する\nエータイマ取消し     オ タイマにG秒を設定する\nカ タイマにtb秒を設定する\n@ 図 3 中の[| ft |],[| g |] に入れる適切なイベントを, 本文中の\n字句を用いて答えよ。\n設問3 (KARAOKE) について, 不具合が発生する条件を 35 字以内で述べよ。\nー 33 -\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3"
+          ],
+          "characterLimits": [
+            "35"
+          ],
+          "mentionsAllChoices": false,
+          "mentionsChoice": true,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q07-p06.webp",
+          "text": "[ x モ 用 紙 〕\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 a",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "カード識別コード",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 b",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "扉識別コード",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2 (1) c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "エラー音を発生する",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-2",
+            "label": "設問2 (1) d",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "オ",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-3",
+            "label": "設問2 (1) e",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "カ",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-4",
+            "label": "設問2 (2) f",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "閉扉",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-5",
+            "label": "設問2 (2) g",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "タイマ満了",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "“1施錠する”処理中に扉を開き,そのままt2秒経過したとき。",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 8,
+      "title": "情報システム開発",
+      "imageCount": 6,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q08-p01.webp",
+        "assets/ap-b-2018-autumn/q08-p02.webp",
+        "assets/ap-b-2018-autumn/q08-p03.webp",
+        "assets/ap-b-2018-autumn/q08-p04.webp",
+        "assets/ap-b-2018-autumn/q08-p05.webp",
+        "assets/ap-b-2018-autumn/q08-p06.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q08-p04.webp",
+          "text": "D 君は, この 3 点の指摘について必要な対策を実施するとともに, 要件定義から設\n計までのプロセスの見直しも行い, フリマサービスの開発プロジェクトに Cl を適用\nLi. CORR, 段階的な機能追加を実現させ, 新機能のリリースサイクルを短縮し\nrom\n\n設問1 本文中の[| 。 |] ~| < | に入れる適切な字句を解答群の中から選\nUO, 記号で答えよ。\n解答群\nア ウォータフォールモデル    イ エクストリームプログラミング\nウ 設計の曖昧性の排除      エ ソフトウェア品質の向上\nオ バグの早期発見         A プロトタイピングモデル\nキ 網羅的なテストケースの作成  ク 要件定義と設計の期間短縮\n設問2 本文中の下線やわについて, 1), (2)に答えよ。\n(1) 既存機能に対するテストを行うために必要な CI ツールのアクティピティを,\n図 1 中の字句を用いて答えよ。\n(2) 既存機能に対するテストについて, 設定したテストケース数の妥当性を評\n価するために考慮すべき値を解答群の中から選び, 記号で答えよ。\n解答群\nア 各アプリケーションのステップ数 イ 設計書の変更ページ数\nウ 対応する改善要望数        エ 追加機能のステップ数\n設問3 図2中の|  q | に入れる適切な字句を答えよ。\n設問4 (CIの試行} について, (1て(3)に答えよ。\n(1) 本文中の指摘 1 について, 指摘者に対するアドバイスとして, 誤っている\nものを解答群の中から選び, 記号で答えよ。\n解答群\nア 改善要望に対応したソースコードから随時チェックインする。\nイ 一つの要求を細かな要求に細分化して開発する。\nウ プログラムを小さな機能単位に分割して開発する。\nエ 変更中のソースコードでもよいので随時チェックインする。\n(2) 本文中の下線@について, CI ツールから送信されるメールを限定する方法\nー 43 一\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3",
+            "設問4"
+          ],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": true,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q08-p05.webp",
+          "text": "&, RDA — Re EET SCS FERAL,\n@ ALORS OWT, CY —O7—-F70-e LOLS eRETS\nLEV, OSA CRAL,\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q08-p06.webp",
+          "text": "( メ モ 用 紙 〕\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3",
+          "s4"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 a",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "イ",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 b",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "エ",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-3",
+            "label": "設問1 c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "オ",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2 (1)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "リグレッションテスト",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-2",
+            "label": "設問2 (2)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "ア",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3 d",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "false",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-1",
+            "label": "設問4 (1)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "エ",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-2",
+            "label": "設問4 (2)",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "各アプリケーションの担当チームにだけメールするようにする。",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-3",
+            "label": "設問4 (3)",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "各アプリケーションのビルド終了後,待ち合わせせず単体テストに移る。",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 9,
+      "title": "プロジェクトマネジメント",
+      "imageCount": 6,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q09-p01.webp",
+        "assets/ap-b-2018-autumn/q09-p02.webp",
+        "assets/ap-b-2018-autumn/q09-p03.webp",
+        "assets/ap-b-2018-autumn/q09-p04.webp",
+        "assets/ap-b-2018-autumn/q09-p05.webp",
+        "assets/ap-b-2018-autumn/q09-p06.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q09-p04.webp",
+          "text": "〔プロジェクト実行計画書のレビュー〕\n\nD 課長は, プロジェクト実行計画書について, C 取締役のレビューを受けた。その\nGR, B 社基幹システムの稼働開始日を厳守するために, スケジュールに関するリス\nク管理を徹底するよう C 取締役から指示された。そこで, D 課長は, 導入において\n発生しがちなリスクについて, 既に X パッケージを導入している他社にヒアリング\nを行った。D 課長は, このヒアリングの結果を踏まえて特定したリスクについて発生\n確率, 追加工期, 優先度, リスク対応戦略, 及び具体的な対応策を取りまとめ, リ\nスク管理表を作成した。ここでリスク対応戦略は, PMBOK ガイド第 5 版に基づいて\n分類した。リスク管理表のうち, 優先度“高\" のものを表 1 に示す。\n\nRl リスク管理表 (抜粋\n業務チームには, X パッケージに関す                         2プロジェクト準備フェ\n[EEE | we | EE\n\nが遅延する。                                   実施する。\n\n関連部門との調整によって, 本プロジ                        本プロジェクトの意思決\n\nェクトの意思決定に時間が掛かってし         1.0                  定の場に C 取締役が参\n\nSt -(/-|- aa\n設計フェーズが遅延する。                            ようにする。\n\n表 1 以外のリスクについては, 田威を全て除去することは困難であり, DO, 発\n生確率も非常に低いことから, リスク対応戦略は | f  ] とした。 ただし, 表 1\n以外のリスクが発生した場合の対応コストに充てるために, コンティンジェンシ予\n備を確保することにした。\n\n設問1 〔本プロジェクトの概要) について, 1)~て(33)に答えよ。\na) 本文中の| 』 |] に入れる最も適切な字句を解答群の中から選び, 記号\nで答えよ。\nABA BE\nア WBS                    イ プロジェクト開始資料\nウ プロジェクト憲章       エ プロジェクト評価指標\n2) 本文中の下線やとすることの狙いは何か。35 字以内で述べよ。\n13 本文中の| b | に入れる適切な字句を, 5字以内で答えよ。\nー 49 一\n",
+          "questionMarkers": [
+            "設問1"
+          ],
+          "characterLimits": [
+            "35",
+            "5"
+          ],
+          "mentionsAllChoices": true,
+          "mentionsChoice": true,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q09-p05.webp",
+          "text": "設問2 〔プロジェクト実行計画の策定}]について, 1て13に答えよ。\na) 本文中の| < | に入れる適切な字句を, 10字以内で答えよ。\n@ 本文中の| q』 |に入れる, B社基幹システムの稼働後に可能とする事\nMe, 35 字以内で述べよ。\n13) 本文中の|  e | に入れる適切な字旬を, 10字以内で答えよ。\n設問3 〔プロジェクト実行計画書のレビュー〕 について, (111, 2に答えよ。\n(1) 表1中の下線2について, 実行可能な施策を 35 字以内で述べよ。\n@) 本文中の| { | に入れる最も適切な字句を解答群の中から選び, 記号\nで答えよ。\n解答群\nア Wat    イ 活用    ウ 強化    エ 共有\nオ 受容    nahi\nー 50 一\n",
+          "questionMarkers": [
+            "設問2",
+            "設問3"
+          ],
+          "characterLimits": [
+            "10",
+            "35",
+            "10",
+            "35"
+          ],
+          "mentionsAllChoices": false,
+          "mentionsChoice": true,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q09-p06.webp",
+          "text": "( メ モ 用 紙 〕\nー 51 一\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 (1) a",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "ウ",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 (2)",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "業務とIT の両部門にまたがる意思決定をトップダウンで行うこと",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-3",
+            "label": "設問1 (3) b",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "RFP",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2 (1) c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "プロトタイプ",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-2",
+            "label": "設問2 (2) d",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "今後の売上規模の拡大にあわせて,柔軟にシステムを拡張すること",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-3",
+            "label": "設問2 (3) e",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "データ形式への変換",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3 (1) X",
+            "type": "short",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "パッケージの教育コースを業務チームに受講させる。",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-2",
+            "label": "設問3 (2) f",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "オ",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 10,
+      "title": "サービスマネジメント",
+      "imageCount": 6,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q10-p01.webp",
+        "assets/ap-b-2018-autumn/q10-p02.webp",
+        "assets/ap-b-2018-autumn/q10-p03.webp",
+        "assets/ap-b-2018-autumn/q10-p04.webp",
+        "assets/ap-b-2018-autumn/q10-p05.webp",
+        "assets/ap-b-2018-autumn/q10-p06.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q10-p04.webp",
+          "text": "〔夜間バッチ処理の終了時刻の遅延〕\nオンライン応答時間の悪化から数日後に, 夜間バッチ処理の終了時刻が遅延するイ\n\nンシデントが発生し, オンラインサービスの開始が遅れた。その結果, 顧客情報照会\n\nができないことから, コールセンタの業務に支障を来した。\nそこで, インシデント対応の| b  ] として, 機能を縮退してオンライン処理\n\nを行うことを G 社と合意し, | c | 機能だけでオンライン処理を行うことにし\n\nた。 その間, コールセンタで顧客情報登録・変更があった場合は, 夜間バッチ処理が\n\n終了し, オンラインサービスが正常に回復した後に対応することにした。\nL 氏は, インシデントの発生原因を調査し, 次のように整理した。\n\n・夜間バッチ処理では, 顧客 DB に登録された全顧客を対象に処理を行っている。夜\n間バッチ処理の設計では, 顧客の登録数 (以下, 顧客登録数という) が 50 万件に\nなるまでは処理が 9 時までに終了するとしていた。\n\n・本年度当初に G 社営業部門が提示したシステム要件では, 顧客登録数が前述の 50\n万件に達するのは1 年半後となっていた。しかし, G 社営業部門では 2 か月前から\n臨時キャンペーンを行い, 顧客登録数が予測よりも早く 50 万件を超えたので, 夜\n間バッチ処理の終了時刻に遅延が発生した。\nそこで, L 氏は, OME DB の顧客登録数を監視項目として追加し, 日常的に監視\n\nすることにした。 さらに, G 社の協力を得て不要な顧客情報を顧客 DB から削除し,\n\n顧客登録数を減らした。\n\nL 氏は, 今後の顧客登録数の増加について, 次のように整理した。\n\n・G 社営業部門の見通しでは, 2 年後に顧客登録数が 100 万件に達する。\n\n・顧客登録数が 100 万件に達するまでは, 9 時までに夜間バッチ処理を終了できるよ\nうに検討し, 3 か月後に予定しているサーバの CPU 能力向上計画に反映する。\n\n〔キャパシティ管理の強化\nL 氏は, サーバの CPU 能力を向上させるまで, オンライン応答時間の悪化が起き\n\nない方策を検討した。CPOU 使用率とオンライン応答時間の関連性を分析した結果,\n\nCPU 使用率が 95%を超えるとオンライン応答時間が急激に悪化する傾向があること\n\nが分かった。 そこで, L Kit, オンラインサービスへの影響を軽減するために CPU\n\n使用率のしきい値を, 95%よりも低い値に設定し, 応答時間の遅延が発生する前に\n\nー 55 一\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q10-p05.webp",
+          "text": "[| 』 | として対応することにした。 また, 今回の夜間バッチ処理の終了時刻の\n遅延に関連して, 今後は2G 社営業部門と定期的に打合せを行い, 本サービスに対す\nる和電要予測に影響を与える, G 社のキャンペーンの実施などに関する情報を事前に入\n手することにした。\n設問1 〔オンライン応答時間の悪化 について, (1, (212に答えよ。\n(1) 本サービスにおけるインシデント管理の目的を解答群の中から選び, 記号\nで答えよ。\n解答群\nア G社営業部門やコールセンタと合意したサービスを迅速に回復するため\nイ 応答時間の悪化の傾向分析を通じてインシデントの再発を防止するた\nめ\nウ 応答時間の悪化の根本原因を特定し, 恒久的な解決策を提案するため\nエ コールセンタからの苦情に関するサービス報告書を作成するため\n@ 本文中の| a | に入れる適切な字句を表 1中の機能名称から選べ。解\n答欄には表 1 中の機能名称に対応する項番を答えよ。\n設問2 夜間バッチ処理の終了時刻の遅延] について, (1て(13に答えよ。\nQ) 本文中の| b | に入れる適切な字句を解答群の中から選び, ASCH\nえよ。\nABER\nア AR   イ 暫定策   ウ 奨励策   エ VAD EWE\n@ 本文中の[| <  ] に入れる適切な字句を表 1中の機能名称から選べ。解\nSMILE 1 中の機能名称に対応する項番を答えよ。\n@) 本文中の下線1で販客登録数を監視項目として追加する目的を, 25 字以内\nで述べよ。\n設問3 〔キャパシティ管理の強化] について, (111, 2に答えよ。\na 本文中の[| q |] に入れる適切な字句を, 10字以内で答えよ。\n(2) 本文中の下線2で G 社営業部門との打合せで情報を入手する目的を, キャ\nパシティ管理の観点から 25 字以内で具体的に述べよ。\nー 56 -\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3"
+          ],
+          "characterLimits": [
+            "25",
+            "10",
+            "25"
+          ],
+          "mentionsAllChoices": false,
+          "mentionsChoice": true,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q10-p06.webp",
+          "text": "[ メ モ 用 紙 )\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 (1)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "ア",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 (2) a",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "2",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2 (1) b",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "イ",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-2",
+            "label": "設問2 (2) c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "1",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-3",
+            "label": "設問2 (3)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "夜間バッチ処理の終了時刻の予測を行うため",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3 (1) d",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "インシデント",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-2",
+            "label": "設問3 (2)",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "キャパシティ計画への影響を把握するため",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    },
+    {
+      "number": 11,
+      "title": "システム監査",
+      "imageCount": 6,
+      "allImages": [
+        "assets/ap-b-2018-autumn/q11-p01.webp",
+        "assets/ap-b-2018-autumn/q11-p02.webp",
+        "assets/ap-b-2018-autumn/q11-p03.webp",
+        "assets/ap-b-2018-autumn/q11-p04.webp",
+        "assets/ap-b-2018-autumn/q11-p05.webp",
+        "assets/ap-b-2018-autumn/q11-p06.webp"
+      ],
+      "ocrPages": [
+        {
+          "image": "assets/ap-b-2018-autumn/q11-p04.webp",
+          "text": "設問1 表 1 中の項番 1 の監査手続(2)と(3)について, 〔新システムの予備調査] (1)の\n状況から, | 』 |],| b | に入れる適切な字句を, それぞれ 10 字以\n内で答えよ。\n設問2 表 1 中の項番 2 の監査手続(1)を策定するに当たり, システム監査人は【〔新シ\nステムの予備調査] 2の状況から, Y 社の本番環境の管理者権限管理には問題\n点が存在すると考えた。その内容を, 25 字以内で述べよ。\n設問3 表1中の項番 2 の監査手続1)について, 〔新システムの予備調査] (3の状況か\nら, 本番環境の管理者権限管理上のリスクを高めている要因を, 25 字以内で述\nべよ。\n設問4 表1中の項番 2 の監査手続(2を実施する場合, 〔新システムの予備調査] (3の\n規程に照らしてみたとき, 具体的な監査ポイントとして最も適切なものを解答群\nの中から選び, 記号で答えよ。\n解答群\nア “管理者用 ID 使用申請書\" に, 使用目的が明記されていることを確かめ\nる。\nイ “管理者用 ID 使用申請書\" の申請者が, 特定の担当者に集中していない\nことを確かめる。\nウ 管理者用 ID のパスワードが, 使用後に毎回変更されていることを確かめ\nる。\nエエ 管理者用 ID のパスワードの使用後に, 情報システム部長の承認を得てい\nることを確かめる。\n設問5 表 1 中の項番 3 の監査手続)において照合すべき[ <c |と[| aq |\nに入れる適切な字句を, それぞれ10 字以内で答えよ。\nー 61 一\n",
+          "questionMarkers": [
+            "設問1",
+            "設問2",
+            "設問3",
+            "設問4",
+            "設問5"
+          ],
+          "characterLimits": [
+            "25",
+            "25",
+            "10"
+          ],
+          "mentionsAllChoices": false,
+          "mentionsChoice": true,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q11-p05.webp",
+          "text": "( メ = 用 紙 )\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        },
+        {
+          "image": "assets/ap-b-2018-autumn/q11-p06.webp",
+          "text": "( メ モ 用 紙 〕\n",
+          "questionMarkers": [],
+          "characterLimits": [],
+          "mentionsAllChoices": false,
+          "mentionsChoice": false,
+          "mentionsNumeric": false
+        }
+      ],
+      "metadata": {
+        "completeGroups": [
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5"
+        ],
+        "fields": [
+          {
+            "id": "s1-1",
+            "label": "設問1 a",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "設計書",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s1-2",
+            "label": "設問1 b",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "追加機能開発",
+            "options": null,
+            "parent": "s1",
+            "reviewedSource": null
+          },
+          {
+            "id": "s2-1",
+            "label": "設問2",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "開発用ID が本番環境に残っていること",
+            "options": null,
+            "parent": "s2",
+            "reviewedSource": null
+          },
+          {
+            "id": "s3-1",
+            "label": "設問3",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "いまだID の棚卸しが実施されていないこと",
+            "options": null,
+            "parent": "s3",
+            "reviewedSource": null
+          },
+          {
+            "id": "s4-1",
+            "label": "設問4",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "ウ",
+            "options": null,
+            "parent": "s4",
+            "reviewedSource": null
+          },
+          {
+            "id": "s5-1",
+            "label": "設問5 c",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "アクセスログ",
+            "options": null,
+            "parent": "s5",
+            "reviewedSource": null
+          },
+          {
+            "id": "s5-2",
+            "label": "設問5 d",
+            "type": "word",
+            "maxLength": null,
+            "maxLengthVerified": false,
+            "verified": false,
+            "correct": null,
+            "reference": "保守作業記録",
+            "options": null,
+            "parent": "s5",
+            "reviewedSource": null
+          }
+        ]
+      },
+      "visualStatus": "NOT_REVIEWED"
+    }
+  ]
+}
