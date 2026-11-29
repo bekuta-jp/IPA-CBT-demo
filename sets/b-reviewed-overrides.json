@@ -1,7 +1,7 @@
 {
   "schemaVersion": "ap-b-reviewed-overrides-v1",
   "basis": "IPA公式公開の旧午後問題冊子・各回の問1の設問画像を目視確認。2024年秋期は公式解答例PDFも照合。",
-  "scope": "2016〜2025年の実施済み18回の問1で画像を直接照合。2025年春期の既存試験運用は別メタデータに保存。その他の設問は未検証のまま。 2018年秋期問1の下線①・②、2021年秋期問1の空欄d・短文も個別欄に分離。 2025年春期問11・設問3（e, f, g）について問題冊子67ページを直接確認し、5/15/10字制限を追加。 2016年春期問2〜11について、公式原本の設問ページを直接確認し、形式・制限・小問分割を補正。 2016年秋期の問2〜問11原本画像の設問・選択肢・文字数指定を直接照合し補正。 2017年春期の問2〜問11の設問ページを直接比較し、選択数・字数制限・複数回答の分割を補正。",
+  "scope": "2016〜2025年の実施済み18回の問1で画像を直接照合。2025年春期の既存試験運用は別メタデータに保存。その他の設問は未検証のまま。 2018年秋期問1の下線①・②、2021年秋期問1の空欄d・短文も個別欄に分離。 2025年春期問11・設問3（e, f, g）について問題冊子67ページを直接確認し、5/15/10字制限を追加。 2016年春期問2〜11について、公式原本の設問ページを直接確認し、形式・制限・小問分割を補正。 2016年秋期の問2〜問11原本画像の設問・選択肢・文字数指定を直接照合し補正。 2017年春期の問2〜問11の設問ページを直接比較し、選択数・字数制限・複数回答の分割を補正。 2017年秋期問2〜問11も問題冊子の設問ページを直接比較して入力形式・文字数・複合解答欄を補正。",
   "sessions": {
     "ap-b-2016-spring": {
       "1": {
@@ -3141,6 +3141,629 @@
           "maxLengthVerified": true,
           "prompt": "10字以内で答える。"
         }
+      },
+      "2": {
+        "s1-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 35,
+          "maxLengthVerified": true
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-3": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reference": "ウ"
+        },
+        "s3-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "イ"
+          ],
+          "reference": "イ"
+        },
+        "s3-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "エ"
+          ],
+          "reference": "エ"
+        },
+        "s3-3": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true
+        },
+        "s4-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "エ"
+          ],
+          "reference": "エ"
+        },
+        "s4-2": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true
+        }
+      },
+      "3": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-4": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-5": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-4": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        }
+      },
+      "4": {
+        "s1-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "イ"
+          ],
+          "reference": "イ"
+        },
+        "s3-3": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reference": "ウ"
+        },
+        "s3-4": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-5": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-6": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-7": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s4-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 20,
+          "maxLengthVerified": true
+        }
+      },
+      "5": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s4-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-3": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 20,
+          "maxLengthVerified": true
+        }
+      },
+      "6": {
+        "s1-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-3": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-4": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-3": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-3": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 35,
+          "maxLengthVerified": true
+        }
+      },
+      "7": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-4": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-5": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s4-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true
+        }
+      },
+      "8": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-4": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s4-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true
+        }
+      },
+      "9": {
+        "s1-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reference": "ウ"
+        },
+        "s2-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ア"
+          ],
+          "reference": "ア"
+        },
+        "s2-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 5,
+          "maxLengthVerified": true,
+          "allowedChars": "alphanumeric"
+        },
+        "s2-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 10,
+          "maxLengthVerified": true
+        },
+        "s3-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "イ"
+          ],
+          "reference": "イ"
+        }
+      },
+      "10": {
+        "s1-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "correct": [
+            "カ"
+          ],
+          "reference": "カ"
+        },
+        "s1-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reference": "ウ"
+        },
+        "s1-3": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true
+        },
+        "s2-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 20,
+          "maxLengthVerified": true
+        },
+        "s2-2": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 20,
+          "maxLengthVerified": true
+        },
+        "s2-3": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "エ"
+          ],
+          "reference": "エ"
+        }
+      },
+      "11": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 10,
+          "maxLengthVerified": true
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 15,
+          "maxLengthVerified": true
+        },
+        "s4-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 10,
+          "maxLengthVerified": true
+        },
+        "s5-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true
+        }
       }
     },
     "ap-b-2018-autumn": {
@@ -4180,6 +4803,143 @@
             "prompt": "意図しない現象を15字以内で答える。",
             "maxLength": 15,
             "maxLengthVerified": true
+          }
+        ]
+      }
+    },
+    "ap-b-2017-autumn": {
+      "4": {
+        "s2-1": [
+          {
+            "parent": "s2",
+            "id": "s2-1-policy",
+            "label": "設問2 セキュリティ設計方針",
+            "type": "short",
+            "reference": "WebAPIへのアクセスは全てHTTPSを用いて行う。",
+            "prompt": "設計方針を35字以内で答える。",
+            "maxLength": 35,
+            "maxLengthVerified": true,
+            "verified": true,
+            "grading": "llm"
+          },
+          {
+            "parent": "s2",
+            "id": "s2-1-reason",
+            "label": "設問2 設計方針の理由",
+            "type": "short",
+            "reference": "HTTPだと盗聴される危険があるから",
+            "prompt": "設計方針が必要な理由を20字以内で答える。",
+            "maxLength": 20,
+            "maxLengthVerified": true,
+            "verified": true,
+            "grading": "llm"
+          }
+        ]
+      },
+      "5": {
+        "s4-2": [
+          {
+            "parent": "s4",
+            "id": "s4-2-row",
+            "label": "設問4 (2) 項番",
+            "type": "word",
+            "reference": "5",
+            "prompt": "通信制御テーブルの変更対象項番を答える。",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": false
+          },
+          {
+            "parent": "s4",
+            "id": "s4-2-action",
+            "label": "設問4 (2) アクション",
+            "type": "word",
+            "reference": "Forward 13",
+            "prompt": "変更後のアクション表記を答える。",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": false
+          }
+        ]
+      },
+      "9": {
+        "s2-4": [
+          {
+            "parent": "s2",
+            "id": "s2-4-vendor",
+            "label": "設問2 (3) ベンダ名",
+            "type": "word",
+            "reference": "L",
+            "prompt": "ベンダ名を答える。",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": false
+          },
+          {
+            "parent": "s2",
+            "id": "s2-4-reason",
+            "label": "設問2 (3) 理由",
+            "type": "short",
+            "reference": "業界での採用実績がないから",
+            "prompt": "理由を20字以内で答える。",
+            "maxLength": 20,
+            "maxLengthVerified": true,
+            "verified": true,
+            "grading": "llm"
+          }
+        ],
+        "s3-2": [
+          {
+            "parent": "s3",
+            "id": "s3-2-under2",
+            "label": "設問3 (2) 下線②",
+            "type": "short",
+            "reference": "システム運用・保守の費用も評価基準に加える。",
+            "prompt": "下線②の変更点を30字以内で答える。",
+            "maxLength": 30,
+            "maxLengthVerified": true,
+            "verified": true,
+            "grading": "llm"
+          },
+          {
+            "parent": "s3",
+            "id": "s3-2-under3",
+            "label": "設問3 (2) 下線③",
+            "type": "short",
+            "reference": "評価項目ごとに重み付けをして点数を合計する。",
+            "prompt": "下線③の変更点を30字以内で答える。",
+            "maxLength": 30,
+            "maxLengthVerified": true,
+            "verified": true,
+            "grading": "llm"
+          }
+        ]
+      },
+      "10": {
+        "s2-4": [
+          {
+            "parent": "s2",
+            "id": "s2-4-value-d",
+            "label": "設問2 (3) 空欄d",
+            "type": "short",
+            "reference": "インシデントの解決目標時間",
+            "prompt": "空欄dに入る内容を20字以内で答える。",
+            "maxLength": 20,
+            "maxLengthVerified": true,
+            "verified": true,
+            "grading": "llm"
+          },
+          {
+            "parent": "s2",
+            "id": "s2-4-under3",
+            "label": "設問2 (3) 下線③",
+            "type": "short",
+            "reference": "サービスデスクは調査依頼先に解決目標時間を遵守させるよう納期を管理する。",
+            "prompt": "追加する内容を40字以内で答える。",
+            "maxLength": 40,
+            "maxLengthVerified": true,
+            "verified": true,
+            "grading": "llm"
           }
         ]
       }
