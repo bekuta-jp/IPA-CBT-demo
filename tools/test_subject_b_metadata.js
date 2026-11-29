@@ -26,7 +26,7 @@ assert.deepEqual(enriched.questions[10].fields.filter(f=>f.sourceGroup==='s3').m
 assert.equal(orig.questions[0].fields.length,5,'do not mutate source past exam JSON');
 assert.equal(enriched.questions.reduce((n,q)=>n+q.fields.filter(f=>!f.fallback).length,0),97);
 const exact=enriched.questions.flatMap(q=>q.fields).filter(f=>f.grading==='exact');
-assert.equal(exact.length,30);
+assert.equal(exact.length,32);
 assert(exact.every(f=>f.verified&&f.correct?.length&&['single','multi','dropdown','word'].includes(f.type)));
 assert.equal(engine.filterAllowed('Aあ1-9B','digits'),'19');
 assert.equal(engine.filterAllowed('ab1あ-2','alphanumeric'),'ab12');
@@ -52,5 +52,5 @@ assert(normalized.questions.some(q=>q.fields.some(f=>f.type==='long')));
   delete missing.questions['4'];
   const partial=engine.applyAnswerMetadata(orig,missing);
   assert(partial.questions[3].fields.every(f=>f.fallback));
-  console.log('PASS: metadata 2025 spring 97 fields, 30 verified exact, Q11 S3 and generic fallback; 11 questions preserved');
+  console.log('PASS: metadata 2025 spring 97 fields, 32 verified exact, Q11 S3 and generic fallback; 11 questions preserved');
 })().catch(e=>{console.error(e);process.exit(1)});
