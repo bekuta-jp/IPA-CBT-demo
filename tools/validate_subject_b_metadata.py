@@ -37,6 +37,9 @@ for q in b['questions']:
                 assert all(v in f['options'] for v in f['correct'])
         if f.get('maxLengthVerified'):
             assert f.get('maxLength') and len(f['reference'])<=f['maxLength']
-assert count==94 and exact==30,(count,exact)
-assert 's3' not in m['questions']['11']['completeGroups'], 'generic fallback test must remain'
-print(f'PASS: 2025 spring official answer metadata: {count} fields, {exact} exact, intentional generic fallback')
+assert count==97 and exact==30,(count,exact)
+assert 's3' in m['questions']['11']['completeGroups']
+assert {f['id'] for f in m['questions']['11']['fields'] if f['parent']=='s3'}=={'s3-1','s3-2','s3-3'}
+assert [f['maxLength'] for f in m['questions']['11']['fields'] if f['parent']=='s3']==[5,15,10]
+assert all(f['verified'] and f['maxLengthVerified'] and f['grading']=='llm' for f in m['questions']['11']['fields'] if f['parent']=='s3')
+print(f'PASS: 2025 spring official answer metadata: {count} fields, {exact} exact, verified Q11 S3 / fallback tested separately')
