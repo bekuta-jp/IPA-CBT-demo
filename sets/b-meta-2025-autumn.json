@@ -218,50 +218,66 @@
           "prompt": "原本の「設問1 a」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "競争優位性"
+          "reference": "競争優位性",
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）"
         },
         {
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2 (1)",
           "prompt": "原本の「設問2 (1)」に対応する解答を入力してください。",
-          "type": "long",
+          "type": "short",
           "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "ワークウェアに快適さやデザインの良さを求める企業が増加しており,需要が\n       拡大している。"
+          "reference": "ワークウェアに快適さやデザインの良さを求める企業が増加しており,需要が\n       拡大している。",
+          "maxLength": 45,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）"
         },
         {
           "parent": "s2",
           "id": "s2-2",
           "label": "設問2 (2) b",
           "prompt": "原本の「設問2 (2) b」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "色やロゴなどのオリジナル性"
+          "reference": "色やロゴなどのオリジナル性",
+          "maxLength": 15,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）"
         },
         {
           "parent": "s2",
           "id": "s2-3",
           "label": "設問2 (3)",
           "prompt": "原本の「設問2 (3)」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "イ"
+          "reference": "イ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "イ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）"
         },
         {
           "parent": "s2",
@@ -270,11 +286,13 @@
           "prompt": "原本の「設問2 (4) c」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "調達コストの削減"
+          "reference": "調達コストの削減",
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）"
         },
         {
           "parent": "s3",
@@ -283,24 +301,35 @@
           "prompt": "原本の「設問3 (1)」に対応する解答を入力してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "経営の方向性を明確にして社内の意思統一を図る。"
+          "reference": "経営の方向性を明確にして社内の意思統一を図る。",
+          "maxLength": 30,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）"
         },
         {
           "parent": "s3",
           "id": "s3-2",
           "label": "設問3 (2) d",
           "prompt": "原本の「設問3 (2) d」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ウ"
+          "reference": "ウ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）"
         },
         {
           "parent": "s3",
@@ -309,11 +338,13 @@
           "prompt": "原本の「設問3 (3)」に対応する解答を入力してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "信頼できる情報として自然に共有される。"
+          "reference": "信頼できる情報として自然に共有される。",
+          "maxLength": 20,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）"
         }
       ]
     },
@@ -332,11 +363,12 @@
           "prompt": "原本の「設問1」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "4"
+          "reference": "4",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s2",
@@ -345,11 +377,12 @@
           "prompt": "原本の「設問2 ア」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "2"
+          "reference": "2",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s2",
@@ -358,11 +391,12 @@
           "prompt": "原本の「設問2 イ」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "4"
+          "reference": "4",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s3",
@@ -371,11 +405,12 @@
           "prompt": "原本の「設問3 ウ」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "lcsl[n - 1, k - 1] + 1"
+          "reference": "lcsl[n - 1, k - 1] + 1",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s3",
@@ -384,11 +419,12 @@
           "prompt": "原本の「設問3 エ」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "lcsl[n, k - 1]"
+          "reference": "lcsl[n, k - 1]",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s3",
@@ -397,11 +433,12 @@
           "prompt": "原本の「設問3 オ」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "lcsl[n - 1, k]"
+          "reference": "lcsl[n - 1, k]",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s3",
@@ -410,11 +447,12 @@
           "prompt": "原本の「設問3 カ」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "lcsl[s, t]"
+          "reference": "lcsl[s, t]",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s4",
@@ -423,11 +461,12 @@
           "prompt": "原本の「設問4 キ」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "st"
+          "reference": "st",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         }
       ]
     },
@@ -444,26 +483,48 @@
           "id": "s1-1",
           "label": "設問1 a",
           "prompt": "原本の「設問1 a」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "エ"
+          "reference": "エ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ"
+          ],
+          "correct": [
+            "エ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s1",
           "id": "s1-2",
           "label": "設問1 b",
           "prompt": "原本の「設問1 b」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ウ"
+          "reference": "ウ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s2",
@@ -472,63 +533,100 @@
           "prompt": "原本の「設問2 (1) c」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "12"
+          "reference": "12",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s2",
           "id": "s2-2",
           "label": "設問2 (2) d",
           "prompt": "原本の「設問2 (2) d」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ア"
+          "reference": "ア",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "correct": [
+            "ア"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s2",
           "id": "s2-3",
           "label": "設問2 (2) e",
           "prompt": "原本の「設問2 (2) e」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "オ"
+          "reference": "オ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "correct": [
+            "オ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s2",
           "id": "s2-4",
           "label": "設問2 (3)",
           "prompt": "原本の「設問2 (3)」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ア"
+          "reference": "ア",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ア"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s3",
           "id": "s3-1",
           "label": "設問3",
           "prompt": "原本の「設問3」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "モバイル通信の帯域が不足する制約"
+          "reference": "モバイル通信の帯域が不足する制約",
+          "maxLength": 20,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s4",
@@ -537,11 +635,12 @@
           "prompt": "原本の「設問4 (1)」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "6,510"
+          "reference": "6,510",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s4",
@@ -550,11 +649,13 @@
           "prompt": "原本の「設問4 (2)」に対応する解答を入力してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "動画のbpp を下げる。"
+          "reference": "動画のbpp を下げる。",
+          "maxLength": 15,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         }
       ]
     },
@@ -571,24 +672,27 @@
           "prompt": "原本の「設問1 (1)」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "L3SW0"
+          "reference": "L3SW0",
+          "maxLength": 4,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s1",
           "id": "s1-2",
           "label": "設問1 (2)",
           "prompt": "原本の「設問1 (2)」に対応する解答を入力してください。",
-          "type": "short",
+          "type": "word",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "社外のメールサーバから送信された社外宛てのメールを中継する処理"
+          "reference": "社外のメールサーバから送信された社外宛てのメールを中継する処理",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s1",
@@ -597,11 +701,12 @@
           "prompt": "原本の「設問1 (3) a」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "Web サーバ"
+          "reference": "Web サーバ",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s1",
@@ -610,11 +715,12 @@
           "prompt": "原本の「設問1 (3) b」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "外部DNS サーバ"
+          "reference": "外部DNS サーバ",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s1",
@@ -623,50 +729,64 @@
           "prompt": "原本の「設問1 (3) c」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "プロキシサーバ"
+          "reference": "プロキシサーバ",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s2",
-          "id": "s2-1",
-          "label": "設問2 (1)",
-          "prompt": "原本の「設問2 (1)」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
-          "allowedChars": "any",
-          "reference": "通過前  200.α.β.2\n       通過後   172.20.1.14"
+          "id": "s2-1-before",
+          "label": "設問2 (1) IGW通過前の宛先IP",
+          "type": "word",
+          "reference": "200.α.β.2",
+          "prompt": "IGW通過前の宛先IPアドレスを答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
+        },
+        {
+          "parent": "s2",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "id": "s2-1-after",
+          "label": "設問2 (1) IGW通過後の宛先IP",
+          "type": "word",
+          "reference": "172.20.1.14",
+          "prompt": "IGW通過後の宛先IPアドレスを答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s2",
           "id": "s2-2",
           "label": "設問2 (2)",
           "prompt": "原本の「設問2 (2)」に対応する解答を入力してください。",
-          "type": "short",
+          "type": "word",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "192.168.1.0/24,172.16.128.0/20"
+          "reference": "192.168.1.0/24,172.16.128.0/20",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s2",
           "id": "s2-3",
           "label": "設問2 (3)",
           "prompt": "原本の「設問2 (3)」に対応する解答を入力してください。",
-          "type": "short",
+          "type": "word",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "プロキシサーバ,メールサーバ,内部DNS サーバ"
+          "reference": "プロキシサーバ,メールサーバ,内部DNS サーバ",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         }
       ]
     },
@@ -686,11 +806,12 @@
           "prompt": "原本の「設問1 a」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "開催番号"
+          "reference": "開催番号",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s1",
@@ -699,11 +820,12 @@
           "prompt": "原本の「設問1 b」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "←"
+          "reference": "←",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s2",
@@ -712,11 +834,12 @@
           "prompt": "原本の「設問2 (1) c」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "レベル"
+          "reference": "レベル",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s2",
@@ -725,24 +848,27 @@
           "prompt": "原本の「設問2 (1) d」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ジャンル"
+          "reference": "ジャンル",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s2",
           "id": "s2-3",
           "label": "設問2 (2)",
           "prompt": "原本の「設問2 (2)」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "定義域が講座区分によって異なるから"
+          "reference": "定義域が講座区分によって異なるから",
+          "maxLength": 20,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s2",
@@ -751,11 +877,12 @@
           "prompt": "原本の「設問2 (3) e」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "年齢層"
+          "reference": "年齢層",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s3",
@@ -764,11 +891,12 @@
           "prompt": "原本の「設問3 f」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ALTER"
+          "reference": "ALTER",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s4",
@@ -777,11 +905,12 @@
           "prompt": "原本の「設問4 g」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "勤務年月日, 講師コード"
+          "reference": "勤務年月日, 講師コード",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s4",
@@ -790,24 +919,26 @@
           "prompt": "原本の「設問4 h」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "CASCADE"
+          "reference": "CASCADE",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         },
         {
           "parent": "s5",
           "id": "s5-1",
           "label": "設問5 i",
           "prompt": "原本の「設問5 i」に対応する解答を入力してください。",
-          "type": "short",
+          "type": "word",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ON t0.講座コード = t1.講座コード AND t0.開催番号 = t1.開催番号"
+          "reference": "ON t0.講座コード = t1.講座コード AND t0.開催番号 = t1.開催番号",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）"
         }
       ]
     },
@@ -825,11 +956,12 @@
           "prompt": "原本の「設問1 (1) e」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "警告"
+          "reference": "警告",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s1",
@@ -838,11 +970,12 @@
           "prompt": "原本の「設問1 (1) f」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "危険"
+          "reference": "危険",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s1",
@@ -851,24 +984,37 @@
           "prompt": "原本の「設問1 (2)」に対応する解答を入力してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "古い体調データが上書きされた。"
+          "reference": "古い体調データが上書きされた。",
+          "maxLength": 20,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s2",
-          "id": "s2-1",
-          "label": "設問2 (1)",
-          "prompt": "原本の「設問2 (1)」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
-          "allowedChars": "any",
-          "reference": "最大値  360\n       最小値  120"
+          "id": "s2-1-max",
+          "label": "設問2 (1) 最大録画サイズ",
+          "type": "word",
+          "reference": "360",
+          "prompt": "1秒間録画時の最大サイズをMバイト単位の整数で答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
+        },
+        {
+          "parent": "s2",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "id": "s2-1-min",
+          "label": "設問2 (1) 最小録画サイズ",
+          "type": "word",
+          "reference": "120",
+          "prompt": "1秒間録画時の最小サイズをMバイト単位の整数で答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s2",
@@ -877,11 +1023,12 @@
           "prompt": "原本の「設問2 (2)」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "300"
+          "reference": "300",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s3",
@@ -890,11 +1037,12 @@
           "prompt": "原本の「設問3 (1) a」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "猫検知"
+          "reference": "猫検知",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s3",
@@ -903,11 +1051,12 @@
           "prompt": "原本の「設問3 (1) b」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "トレイの正面に"
+          "reference": "トレイの正面に",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s3",
@@ -916,11 +1065,12 @@
           "prompt": "原本の「設問3 (1) c」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "撮影"
+          "reference": "撮影",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s3",
@@ -929,37 +1079,42 @@
           "prompt": "原本の「設問3 (1) d」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "カメラ停止"
+          "reference": "カメラ停止",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s3",
           "id": "s3-5",
           "label": "設問3 (2)",
           "prompt": "原本の「設問3 (2)」に対応する解答を入力してください。",
-          "type": "long",
+          "type": "short",
           "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "餌を供給した直後のトレイ上の餌の量から食事完了時のトレイ上の餌の量を引\n      く。"
+          "reference": "餌を供給した直後のトレイ上の餌の量から食事完了時のトレイ上の餌の量を引\n      く。",
+          "maxLength": 40,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s3",
           "id": "s3-6",
           "label": "設問3 (3) g",
           "prompt": "原本の「設問3 (3) g」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "トレイ上の餌の増加量"
+          "reference": "トレイ上の餌の増加量",
+          "maxLength": 15,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         }
       ]
     },
@@ -975,65 +1130,131 @@
           "id": "s1-1",
           "label": "設問1 (1) a",
           "prompt": "原本の「設問1 (1) a」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "カ"
+          "reference": "カ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク"
+          ],
+          "correct": [
+            "カ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s1",
           "id": "s1-2",
           "label": "設問1 (1) b",
           "prompt": "原本の「設問1 (1) b」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "エ"
+          "reference": "エ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク"
+          ],
+          "correct": [
+            "エ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s1",
           "id": "s1-3",
           "label": "設問1 (1) c",
           "prompt": "原本の「設問1 (1) c」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "キ"
+          "reference": "キ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク"
+          ],
+          "correct": [
+            "キ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s1",
           "id": "s1-4",
           "label": "設問1 (1) d",
           "prompt": "原本の「設問1 (1) d」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ウ"
+          "reference": "ウ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s1",
           "id": "s1-5",
           "label": "設問1 (2)",
           "prompt": "原本の「設問1 (2)」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "エ"
+          "reference": "エ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "エ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s1",
@@ -1042,11 +1263,13 @@
           "prompt": "原本の「設問1 (3)」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "非活性化"
+          "reference": "非活性化",
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s2",
@@ -1055,24 +1278,28 @@
           "prompt": "原本の「設問2 (1)」に対応する解答を入力してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "閉店時刻の30 分前までとする。"
+          "reference": "閉店時刻の30 分前までとする。",
+          "maxLength": 20,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s2",
           "id": "s2-2",
           "label": "設問2 (2)",
           "prompt": "原本の「設問2 (2)」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "商品の並び順"
+          "reference": "商品の並び順",
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s3",
@@ -1081,24 +1308,36 @@
           "prompt": "原本の「設問3 (1)」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "ページネーション"
+          "reference": "ページネーション",
+          "maxLength": 15,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s3",
           "id": "s3-2",
           "label": "設問3 (2)",
           "prompt": "原本の「設問3 (2)」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "エ"
+          "reference": "エ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "エ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         }
       ]
     },
@@ -1114,52 +1353,86 @@
           "id": "s1-1",
           "label": "設問1",
           "prompt": "原本の「設問1」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "試行錯誤しながら開発を進める必要があること"
+          "reference": "試行錯誤しながら開発を進める必要があること",
+          "maxLength": 25,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）"
         },
         {
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2 (1) a",
           "prompt": "原本の「設問2 (1) a」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "カ"
+          "reference": "カ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク",
+            "ケ"
+          ],
+          "correct": [
+            "カ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）"
         },
         {
           "parent": "s2",
           "id": "s2-2",
           "label": "設問2 (1) b",
           "prompt": "原本の「設問2 (1) b」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "キ"
+          "reference": "キ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ",
+            "キ",
+            "ク",
+            "ケ"
+          ],
+          "correct": [
+            "キ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）"
         },
         {
           "parent": "s2",
           "id": "s2-3",
           "label": "設問2 (2)",
           "prompt": "原本の「設問2 (2)」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "優先度の高いタスクを3 週間で終了させるため"
+          "reference": "優先度の高いタスクを3 週間で終了させるため",
+          "maxLength": 25,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）"
         },
         {
           "parent": "s2",
@@ -1168,11 +1441,13 @@
           "prompt": "原本の「設問2 (3) c」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "リファクタリング"
+          "reference": "リファクタリング",
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）"
         },
         {
           "parent": "s3",
@@ -1181,11 +1456,12 @@
           "prompt": "原本の「設問3 (1) d」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "1"
+          "reference": "1",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）"
         },
         {
           "parent": "s3",
@@ -1194,11 +1470,13 @@
           "prompt": "原本の「設問3 (2) e」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "チケットを発行"
+          "reference": "チケットを発行",
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）"
         }
       ]
     },
@@ -1217,24 +1495,28 @@
           "prompt": "原本の「設問1 a」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "SPOC"
+          "reference": "SPOC",
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）"
         },
         {
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2 (1) b",
           "prompt": "原本の「設問2 (1) b」に対応する解答を入力してください。",
-          "type": "long",
+          "type": "word",
           "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "・可用性\n         ・稼働率"
+          "reference": "・可用性\n         ・稼働率",
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）"
         },
         {
           "parent": "s2",
@@ -1243,11 +1525,12 @@
           "prompt": "原本の「設問2 (2) c」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "158"
+          "reference": "158",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）"
         },
         {
           "parent": "s3",
@@ -1256,11 +1539,13 @@
           "prompt": "原本の「設問3 (1) d」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "優先度"
+          "reference": "優先度",
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）"
         },
         {
           "parent": "s3",
@@ -1269,11 +1554,13 @@
           "prompt": "原本の「設問3 (2) e」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "エスカレーション"
+          "reference": "エスカレーション",
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）"
         },
         {
           "parent": "s4",
@@ -1282,11 +1569,13 @@
           "prompt": "原本の「設問4 (1)」に対応する解答を入力してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "利用者の疑問が解決しなかった問合せの発生頻度を分析する。"
+          "reference": "利用者の疑問が解決しなかった問合せの発生頻度を分析する。",
+          "maxLength": 40,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）"
         },
         {
           "parent": "s4",
@@ -1295,11 +1584,13 @@
           "prompt": "原本の「設問4 (2) f」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "入力されたキーワード"
+          "reference": "入力されたキーワード",
+          "maxLength": 12,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）"
         },
         {
           "parent": "s4",
@@ -1308,11 +1599,13 @@
           "prompt": "原本の「設問4 (2) g」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "問合せキーワード"
+          "reference": "問合せキーワード",
+          "maxLength": 12,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）"
         }
       ]
     },
@@ -1332,24 +1625,38 @@
           "prompt": "原本の「設問1 a」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "代替の管理策の適用"
+          "reference": "代替の管理策の適用",
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2 b",
           "prompt": "原本の「設問2 b」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "エ"
+          "reference": "エ",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ",
+            "カ"
+          ],
+          "correct": [
+            "エ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s3",
@@ -1358,11 +1665,13 @@
           "prompt": "原本の「設問3 (1) c」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "委託先"
+          "reference": "委託先",
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s3",
@@ -1371,11 +1680,13 @@
           "prompt": "原本の「設問3 (2) d」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "P 社システム統括部"
+          "reference": "P 社システム統括部",
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s3",
@@ -1384,11 +1695,13 @@
           "prompt": "原本の「設問3 (3) e」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "是正を進めるよう指導,支援"
+          "reference": "是正を進めるよう指導,支援",
+          "maxLength": 15,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s4",
@@ -1397,11 +1710,13 @@
           "prompt": "原本の「設問4 (1) f」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "承認の記録"
+          "reference": "承認の記録",
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s4",
@@ -1410,11 +1725,13 @@
           "prompt": "原本の「設問4 (2) g」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "更新の内容及び理由"
+          "reference": "更新の内容及び理由",
+          "maxLength": 10,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s5",
@@ -1423,11 +1740,13 @@
           "prompt": "原本の「設問5 h」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "各管理表"
+          "reference": "各管理表",
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         },
         {
           "parent": "s5",
@@ -1436,11 +1755,13 @@
           "prompt": "原本の「設問5 i」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "点検表"
+          "reference": "点検表",
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問11）"
         }
       ]
     }
