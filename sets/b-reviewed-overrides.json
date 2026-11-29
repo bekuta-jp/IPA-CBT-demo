@@ -6309,12 +6309,6 @@
           "maxLengthVerified": true
         },
         "s2-1": {
-          "type": "word",
-          "verified": true,
-          "grading": "llm",
-          "maxLengthVerified": false
-        },
-        "s2-2": {
           "type": "single",
           "verified": true,
           "grading": "exact",
@@ -6329,7 +6323,7 @@
           ],
           "reference": "イ"
         },
-        "s2-3": {
+        "s2-2": {
           "type": "short",
           "verified": true,
           "grading": "llm",
@@ -12629,36 +12623,6 @@
           "maxLength": 40,
           "maxLengthVerified": true
         },
-        "s4-1": {
-          "type": "single",
-          "verified": true,
-          "grading": "exact",
-          "options": [
-            "ア",
-            "イ",
-            "ウ",
-            "エ"
-          ],
-          "correct": [
-            "ウ"
-          ],
-          "reference": "ウ"
-        },
-        "s4-2": {
-          "type": "single",
-          "verified": true,
-          "grading": "exact",
-          "options": [
-            "ア",
-            "イ",
-            "ウ",
-            "エ"
-          ],
-          "correct": [
-            "エ"
-          ],
-          "reference": "エ"
-        },
         "s5-1": {
           "type": "short",
           "verified": true,
@@ -15907,6 +15871,50 @@
             "prompt": "式④の整数を答える。"
           }
         ]
+      },
+      "8": {
+        "s4-1": [
+          {
+            "parent": "s4",
+            "id": "s4-1-underline3",
+            "label": "設問4 下線③",
+            "type": "single",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ"
+            ],
+            "correct": [
+              "ウ"
+            ],
+            "reference": "ウ",
+            "verified": true,
+            "grading": "exact",
+            "maxLengthVerified": false,
+            "prompt": "下線③に対応するテストの種類を選ぶ。"
+          },
+          {
+            "parent": "s4",
+            "id": "s4-1-underline4",
+            "label": "設問4 下線④",
+            "type": "single",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ"
+            ],
+            "correct": [
+              "エ"
+            ],
+            "reference": "エ",
+            "verified": true,
+            "grading": "exact",
+            "maxLengthVerified": false,
+            "prompt": "下線④に対応するテストの種類を選ぶ。"
+          }
+        ]
       }
     },
     "ap-b-2023-autumn": {
@@ -16160,32 +16168,6 @@
             "type": "word",
             "reference": "2",
             "prompt": "prime3(20)でL3の実行回数を答える。"
-          }
-        ]
-      },
-      "9": {
-        "s2-1": [
-          {
-            "parent": "s2",
-            "verified": true,
-            "grading": "llm",
-            "maxLengthVerified": false,
-            "id": "s2-1-recommend",
-            "label": "設問2 (1) 対応策",
-            "type": "word",
-            "reference": "イ",
-            "prompt": "最適な対応策を解答群から選ぶ。"
-          },
-          {
-            "parent": "s2",
-            "verified": true,
-            "grading": "llm",
-            "maxLengthVerified": false,
-            "id": "s2-1-reason",
-            "label": "設問2 (1) 判断理由",
-            "type": "short",
-            "reference": "ステークホルダーとの合意を形成するため",
-            "prompt": "選択した理由を原本の指定字数内で答える。"
           }
         ]
       },
