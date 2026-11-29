@@ -24,7 +24,7 @@ def main():
         assert [q['number'] for q in bank['questions']]==list(range(1,12))
         total['sessions']+=1
         reviewed=manual['sessions'].get(sid,{})
-        expectedReview=sum(len(v) for v in reviewed.values())
+        expectedReview=sum(len(v) for v in reviewed.values())+sum(len(children) for splits in manual.get('fieldSplits',{}).get(sid,{}).values() for children in splits.values())
         gotReview=0
         for q in bank['questions']:
             original={f['id']:f for f in q['fields']}
@@ -62,11 +62,20 @@ def main():
                 assert f.get('reviewedSource')
                 for prop,value in changes.items():
                     assert f.get(prop)==value,(sid,q['number'],fieldId,prop,f.get(prop),value)
+            for replacedId,children in manual.get('fieldSplits',{}).get(sid,{}).get(str(q['number']),{}).items():
+                assert replacedId not in byid,(sid,q['number'],replacedId)
+                assert len(children)>=2
+                for child in children:
+                    assert child['id'] in byid
+                    target=byid[child['id']]
+                    assert target.get('reviewedSource')
+                    for prop,value in child.items():
+                        assert target.get(prop)==value,(sid,q['number'],child['id'],prop)
             total['bigQuestions']+=1
         assert gotReview==expectedReview,(sid,gotReview,expectedReview)
     assert total['bigQuestions']==209
-    assert total['reviewed']==sum(len(v) for s in manual['sessions'].values() for v in s.values())
-    assert total['reviewed']>=140
+    assert total['reviewed']==sum(len(v) for s in manual['sessions'].values() for v in s.values())+sum(len(children) for blocks in manual.get('fieldSplits',{}).values() for splits in blocks.values() for children in splits.values())
+    assert total['reviewed']>=144
     print('QA COMPLETE',json.dumps(total,ensure_ascii=False))
     print('NOTE: structural validation is NOT a full visual review of all question scans')
 
