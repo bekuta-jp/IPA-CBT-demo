@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'tools/generate_b_metadata.py'
+      - 'sets/b-reviewed-overrides.json'
       - '.github/workflows/expand-b-answer-metadata.yml'
 permissions:
   contents: write
@@ -54,8 +55,14 @@ jobs:
                       assert field['type'] in {'word','short','long','single','multi','dropdown'}
                       assert len(field['reference'])>0
                       if item['id']!='ap-b-2025-spring':
-                          assert field['verified'] is False and field['grading']=='llm'
-                          assert field['maxLengthVerified'] is False
+                          if not field.get('reviewedSource'):
+                              assert field['verified'] is False and field['grading']=='llm'
+                              assert field['maxLengthVerified'] is False
+                          else:
+                              if field['grading']=='exact':
+                                  assert field['verified'] is True and field.get('correct')
+                              if field.get('maxLengthVerified'):
+                                  assert 1<=field['maxLength']<=1000
                       auto+=field['grading']=='exact'
                   fallback+=len(ids)-len(groups)
                   filled+=len(spec['fields'])
