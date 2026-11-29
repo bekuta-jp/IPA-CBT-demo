@@ -1,7 +1,7 @@
 {
   "schemaVersion": "ap-b-reviewed-overrides-v1",
   "basis": "IPA公式公開の旧午後問題冊子・各回の問1の設問画像を目視確認。2024年秋期は公式解答例PDFも照合。",
-  "scope": "2016〜2025年の実施済み18回の問1で画像を直接照合。2025年春期の既存試験運用は別メタデータに保存。その他の設問は未検証のまま。",
+  "scope": "2016〜2025年の実施済み18回の問1で画像を直接照合。2025年春期の既存試験運用は別メタデータに保存。その他の設問は未検証のまま。 2018年秋期問1の下線①・②、2021年秋期問1の空欄d・短文も個別欄に分離。",
   "sessions": {
     "ap-b-2016-spring": {
       "1": {
@@ -1896,6 +1896,86 @@
           "maxLengthVerified": true,
           "prompt": "5字以内で用語を答える。"
         }
+      }
+    }
+  },
+  "fieldSplits": {
+    "ap-b-2018-autumn": {
+      "1": {
+        "s3-1": [
+          {
+            "parent": "s3",
+            "id": "s3-1-underline1",
+            "label": "設問3 (1) 下線①",
+            "type": "single",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ",
+              "オ"
+            ],
+            "correct": [
+              "イ"
+            ],
+            "grading": "exact",
+            "verified": true,
+            "reference": "イ",
+            "maxLengthVerified": false,
+            "prompt": "下線①に対応する項目を解答群から一つ選び、記号で答える。"
+          },
+          {
+            "parent": "s3",
+            "id": "s3-1-underline2",
+            "label": "設問3 (1) 下線②",
+            "type": "single",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ",
+              "オ"
+            ],
+            "correct": [
+              "ウ"
+            ],
+            "grading": "exact",
+            "verified": true,
+            "reference": "ウ",
+            "maxLengthVerified": false,
+            "prompt": "下線②に対応する項目を解答群から一つ選び、記号で答える。"
+          }
+        ]
+      }
+    },
+    "ap-b-2021-autumn": {
+      "1": {
+        "s3-4": [
+          {
+            "parent": "s3",
+            "id": "s3-4-blank-d",
+            "label": "設問3 (4) 空欄d",
+            "type": "word",
+            "reference": "中が透けて見える",
+            "grading": "llm",
+            "verified": true,
+            "maxLength": 10,
+            "maxLengthVerified": true,
+            "prompt": "本文の空欄dを10字以内で答える。"
+          },
+          {
+            "parent": "s3",
+            "id": "s3-4-action",
+            "label": "設問3 (4) 追加の不正行為",
+            "type": "short",
+            "reference": "秘密書類の持出し",
+            "grading": "llm",
+            "verified": false,
+            "maxLength": 15,
+            "maxLengthVerified": true,
+            "prompt": "貸与によって低減できる不正行為を15字以内で答える。"
+          }
+        ]
       }
     }
   }
