@@ -1,7 +1,7 @@
 {
   "schemaVersion": "ap-b-reviewed-overrides-v1",
   "basis": "IPA公式公開の旧午後問題冊子・各回の問1の設問画像を目視確認。2024年秋期は公式解答例PDFも照合。",
-  "scope": "2016〜2025年の実施済み18回の問1で画像を直接照合。2025年春期の既存試験運用は別メタデータに保存。その他の設問は未検証のまま。 2018年秋期問1の下線①・②、2021年秋期問1の空欄d・短文も個別欄に分離。 2025年春期問11・設問3（e, f, g）について問題冊子67ページを直接確認し、5/15/10字制限を追加。 2016年春期問2〜11について、公式原本の設問ページを直接確認し、形式・制限・小問分割を補正。 2016年秋期の問2〜問11原本画像の設問・選択肢・文字数指定を直接照合し補正。 2017年春期の問2〜問11の設問ページを直接比較し、選択数・字数制限・複数回答の分割を補正。 2017年秋期問2〜問11も問題冊子の設問ページを直接比較して入力形式・文字数・複合解答欄を補正。 2018年春期問2～11も公式問題画像の設問ページを直接比較し、入力形式、文字数、複合欄を補正。 2018年秋期問2〜11は公式原本の設問ページを視覚的に確認し、選択数・記述字数と入力形式を照合。 2019年春期問2〜問11の設問画像を視覚的に確認し、選択形式・文字数・複合欄を修正。 2019年秋期問2〜問11の原本設問ページを比較し、文字数と選択方式、複合回答欄を補正。",
+  "scope": "2016〜2025年の実施済み18回の問1で画像を直接照合。2025年春期の既存試験運用は別メタデータに保存。その他の設問は未検証のまま。 2018年秋期問1の下線①・②、2021年秋期問1の空欄d・短文も個別欄に分離。 2025年春期問11・設問3（e, f, g）について問題冊子67ページを直接確認し、5/15/10字制限を追加。 2016年春期問2〜11について、公式原本の設問ページを直接確認し、形式・制限・小問分割を補正。 2016年秋期の問2〜問11原本画像の設問・選択肢・文字数指定を直接照合し補正。 2017年春期の問2〜問11の設問ページを直接比較し、選択数・字数制限・複数回答の分割を補正。 2017年秋期問2〜問11も問題冊子の設問ページを直接比較して入力形式・文字数・複合解答欄を補正。 2018年春期問2～11も公式問題画像の設問ページを直接比較し、入力形式、文字数、複合欄を補正。 2018年秋期問2〜11は公式原本の設問ページを視覚的に確認し、選択数・記述字数と入力形式を照合。 2019年春期問2〜問11の設問画像を視覚的に確認し、選択形式・文字数・複合欄を修正。 2019年秋期問2〜問11の原本設問ページを比較し、文字数と選択方式、複合回答欄を補正。 2020年10月期問2〜11の原本設問ページを直接確認し、選択式・字数・複合解答欄を修正。",
   "sessions": {
     "ap-b-2016-spring": {
       "1": {
@@ -3382,6 +3382,616 @@
           "verified": false,
           "grading": "llm",
           "prompt": "指定字数以内で説明してください。"
+        }
+      },
+      "2": {
+        "s1-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 25,
+          "maxLengthVerified": true
+        },
+        "s2-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reference": "ウ"
+        },
+        "s2-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reference": "ウ"
+        },
+        "s2-3": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "イ"
+          ],
+          "reference": "イ"
+        },
+        "s2-4": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 15,
+          "maxLengthVerified": true
+        },
+        "s3-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 15,
+          "maxLengthVerified": true
+        },
+        "s3-2": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true
+        },
+        "s3-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 5,
+          "maxLengthVerified": true
+        }
+      },
+      "3": {
+        "s1-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-3": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-3": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s4-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s4-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        }
+      },
+      "4": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-4": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 20,
+          "maxLengthVerified": true
+        },
+        "s2-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "イ"
+          ],
+          "reference": "イ"
+        },
+        "s2-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ア"
+          ],
+          "reference": "ア"
+        },
+        "s3-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 35,
+          "maxLengthVerified": true
+        },
+        "s3-2": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true
+        }
+      },
+      "5": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-2": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true
+        }
+      },
+      "6": {
+        "s1-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-2": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-3": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-4": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-5": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-6": {
+          "type": "long",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        }
+      },
+      "7": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s3-4": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true
+        },
+        "s4-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 25,
+          "maxLengthVerified": true
+        }
+      },
+      "8": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "イ"
+          ],
+          "reference": "イ"
+        },
+        "s2-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ"
+          ],
+          "correct": [
+            "オ"
+          ],
+          "reference": "オ"
+        },
+        "s2-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-4": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ア"
+          ],
+          "reference": "ア"
+        },
+        "s3-2": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 35,
+          "maxLengthVerified": true
+        }
+      },
+      "9": {
+        "s1-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s1-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-4": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false
+        },
+        "s2-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "イ"
+          ],
+          "reference": "イ"
+        },
+        "s2-2": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true
+        },
+        "s3-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true
+        },
+        "s4-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 25,
+          "maxLengthVerified": true
+        }
+      },
+      "10": {
+        "s1-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ア"
+          ],
+          "reference": "ア"
+        },
+        "s2-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 40,
+          "maxLengthVerified": true
+        },
+        "s2-2": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 15,
+          "maxLengthVerified": true
+        },
+        "s3-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ"
+          ],
+          "correct": [
+            "エ"
+          ],
+          "reference": "エ"
+        },
+        "s3-2": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true
+        }
+      },
+      "11": {
+        "s1-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 30,
+          "maxLengthVerified": true
+        },
+        "s2-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 10,
+          "maxLengthVerified": true
+        },
+        "s2-2": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 10,
+          "maxLengthVerified": true
+        },
+        "s2-3": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 10,
+          "maxLengthVerified": true
+        },
+        "s3-1": {
+          "type": "short",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 35,
+          "maxLengthVerified": true
+        },
+        "s4-1": {
+          "type": "single",
+          "verified": true,
+          "grading": "exact",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "reference": "ウ"
+        },
+        "s5-1": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLength": 10,
+          "maxLengthVerified": true
         }
       }
     },
@@ -8239,6 +8849,144 @@
             "prompt": "変更内容を30字以内で答える。",
             "maxLength": 30,
             "maxLengthVerified": true
+          }
+        ]
+      }
+    },
+    "ap-b-2020-october": {
+      "5": {
+        "s2-2": [
+          {
+            "parent": "s2",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": false,
+            "id": "s2-2-device",
+            "label": "設問2 (2) 機器名",
+            "type": "word",
+            "reference": "L3SW2",
+            "prompt": "DHCPリレーエージェントを稼働させる機器を答える。"
+          },
+          {
+            "parent": "s2",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": true,
+            "id": "s2-2-reason",
+            "label": "設問2 (2) 理由",
+            "type": "short",
+            "reference": "DHCPサーバは営業所1のTCと異なるセグメントに設置されるため",
+            "prompt": "その機器で中継が必要な理由を40字以内で答える。",
+            "maxLength": 40
+          }
+        ],
+        "s3-1": [
+          {
+            "parent": "s3",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": false,
+            "id": "s3-1-notvia",
+            "label": "設問3 (1) 経由しなくなる通信",
+            "type": "word",
+            "reference": "1,2",
+            "prompt": "該当する表中の項番を全て答える。"
+          },
+          {
+            "parent": "s3",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": false,
+            "id": "s3-1-via",
+            "label": "設問3 (1) 新たに経由する通信",
+            "type": "word",
+            "reference": "4,6",
+            "prompt": "該当する表中の項番を全て答える。"
+          },
+          {
+            "parent": "s3",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": false,
+            "id": "s3-1-band",
+            "label": "設問3 (1) 平均通信帯域（Mビット/秒）",
+            "type": "word",
+            "reference": "35",
+            "prompt": "混雑時の平均通信帯域を数値で答える。"
+          }
+        ]
+      },
+      "8": {
+        "s3-1": [
+          {
+            "parent": "s3",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": true,
+            "id": "s3-1-cause",
+            "label": "設問3 (1) 問題点の原因",
+            "type": "short",
+            "reference": "問題の解決方法まで議論してしまった点",
+            "prompt": "原因を25字以内で述べる。",
+            "maxLength": 25
+          },
+          {
+            "parent": "s3",
+            "verified": true,
+            "grading": "llm",
+            "maxLengthVerified": true,
+            "id": "s3-1-remedy",
+            "label": "設問3 (1) 解決策",
+            "type": "short",
+            "reference": "問題解決のための会議体を別途設ける。",
+            "prompt": "対策を25字以内で述べる。",
+            "maxLength": 25
+          }
+        ]
+      },
+      "10": {
+        "s2-3": [
+          {
+            "parent": "s2",
+            "verified": true,
+            "grading": "exact",
+            "maxLengthVerified": false,
+            "id": "s2-3-initial",
+            "label": "設問2 (3) (a) 初期費用",
+            "type": "multi",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ"
+            ],
+            "correct": [
+              "ウ",
+              "エ"
+            ],
+            "reference": "ウ、エ",
+            "prompt": "初期費用に分類される費用を全て選ぶ。"
+          },
+          {
+            "parent": "s2",
+            "verified": true,
+            "grading": "exact",
+            "maxLengthVerified": false,
+            "id": "s2-3-operating",
+            "label": "設問2 (3) (b) 運用費用",
+            "type": "multi",
+            "options": [
+              "ア",
+              "イ",
+              "ウ",
+              "エ"
+            ],
+            "correct": [
+              "ア",
+              "イ"
+            ],
+            "reference": "ア、イ",
+            "prompt": "運用費用に分類される費用を全て選ぶ。"
           }
         ]
       }
