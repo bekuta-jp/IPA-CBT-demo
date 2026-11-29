@@ -39,7 +39,7 @@ const app = vm.runInNewContext(code, {console, fetch: async()=>{throw Error('une
           for (const f of list) {
             assert.equal(f.sourceAnswerGroup, p.reference);
             assert(f.reference.trim());
-            assert(f.type==='word'||f.type==='short'||f.type==='long'||entry.id==='ap-b-2025-spring');
+            assert(f.type==='word'||f.type==='short'||f.type==='long'||f.reviewedSource||entry.id==='ap-b-2025-spring');
           }
           if(list.length>1)split++;
         } else {
@@ -50,9 +50,14 @@ const app = vm.runInNewContext(code, {console, fetch: async()=>{throw Error('une
       }
       for(const f of q.fields){
         if(entry.id!=='ap-b-2025-spring'){
-          assert.equal(f.grading,'llm');
-          assert.equal(f.verified,false);
-          assert.equal(f.maxLengthVerified,false);
+          if(!f.reviewedSource){
+            assert.equal(f.grading,'llm');
+            assert.equal(f.verified,false);
+            assert.equal(f.maxLengthVerified,false);
+          }else if(f.grading==='exact'){
+            assert.equal(f.verified,true);
+            assert.ok(f.correct.length);
+          }
         }
       }
       total+=q.fields.length;
