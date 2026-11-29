@@ -160,16 +160,29 @@
         },
         {
           "parent": "s3",
-          "id": "s3-4",
-          "label": "設問3 (4) d",
-          "prompt": "原本の「設問3 (4) d」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "id": "s3-4-blank-d",
+          "label": "設問3 (4) 空欄d",
+          "type": "word",
+          "reference": "中が透けて見える",
           "grading": "llm",
-          "maxLengthVerified": false,
-          "allowedChars": "any",
-          "reference": "中が透けて見える\n       行為 秘密書類の持出し"
+          "verified": true,
+          "maxLength": 10,
+          "maxLengthVerified": true,
+          "prompt": "本文の空欄dを10字以内で答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+        },
+        {
+          "parent": "s3",
+          "id": "s3-4-action",
+          "label": "設問3 (4) 追加の不正行為",
+          "type": "short",
+          "reference": "秘密書類の持出し",
+          "grading": "llm",
+          "verified": false,
+          "maxLength": 15,
+          "maxLengthVerified": true,
+          "prompt": "貸与によって低減できる不正行為を15字以内で答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         }
       ]
     },

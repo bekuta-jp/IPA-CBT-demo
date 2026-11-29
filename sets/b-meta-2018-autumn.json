@@ -178,16 +178,47 @@
         },
         {
           "parent": "s3",
-          "id": "s3-1",
-          "label": "設問3 (1)",
-          "prompt": "原本の「設問3 (1)」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
-          "verified": false,
-          "grading": "llm",
+          "id": "s3-1-underline1",
+          "label": "設問3 (1) 下線①",
+          "type": "single",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ"
+          ],
+          "correct": [
+            "イ"
+          ],
+          "grading": "exact",
+          "verified": true,
+          "reference": "イ",
           "maxLengthVerified": false,
-          "allowedChars": "any",
-          "reference": "下線1 イ\n       下線2 ウ"
+          "prompt": "下線①に対応する項目を解答群から一つ選び、記号で答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
+        },
+        {
+          "parent": "s3",
+          "id": "s3-1-underline2",
+          "label": "設問3 (1) 下線②",
+          "type": "single",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ",
+            "オ"
+          ],
+          "correct": [
+            "ウ"
+          ],
+          "grading": "exact",
+          "verified": true,
+          "reference": "ウ",
+          "maxLengthVerified": false,
+          "prompt": "下線②に対応する項目を解答群から一つ選び、記号で答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s3",
