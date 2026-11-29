@@ -37,7 +37,7 @@ for q in b['questions']:
                 assert all(v in f['options'] for v in f['correct'])
         if f.get('maxLengthVerified'):
             assert f.get('maxLength') and len(f['reference'])<=f['maxLength']
-assert count==97 and exact==30,(count,exact)
+assert count==97 and exact==32,(count,exact)
 assert 's3' in m['questions']['11']['completeGroups']
 assert {f['id'] for f in m['questions']['11']['fields'] if f['parent']=='s3'}=={'s3-1','s3-2','s3-3'}
 assert [f['maxLength'] for f in m['questions']['11']['fields'] if f['parent']=='s3']==[5,15,10]
