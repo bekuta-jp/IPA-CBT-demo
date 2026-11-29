@@ -1,0 +1,95 @@
+name: Audit AP Subject B Source Evidence 2016-2025
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/audit_b_ocr_evidence.py'
+      - '.github/workflows/audit-b-source-evidence.yml'
+permissions:
+  contents: write
+jobs:
+  collect:
+    strategy:
+      fail-fast: false
+      matrix:
+        session:
+          - 2016-spring
+          - 2016-autumn
+          - 2017-spring
+          - 2017-autumn
+          - 2018-spring
+          - 2018-autumn
+          - 2019-spring
+          - 2019-autumn
+          - 2020-october
+          - 2021-spring
+          - 2021-autumn
+          - 2022-spring
+          - 2022-autumn
+          - 2023-spring
+          - 2023-autumn
+          - 2024-spring
+          - 2024-autumn
+          - 2025-spring
+          - 2025-autumn
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Japanese OCR and image tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-jpn
+          python -m pip install 'pytesseract>=0.3.13,<1' 'Pillow>=11,<13'
+      - name: Collect source OCR (diagnostic only)
+        run: python tools/audit_b_ocr_evidence.py --session '${{ matrix.session }}'
+      - name: Upload diagnostic report
+        uses: actions/upload-artifact@v4
+        with:
+          name: b-ocr-${{ matrix.session }}
+          path: audit/ocr/${{ matrix.session }}.json
+          retention-days: 2
+          if-no-files-found: error
+  index:
+    needs: collect
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: b-ocr-*
+          path: audit/ocr/
+          merge-multiple: true
+      - name: Verify coverage of all registered B questions
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          index=json.loads(Path('sets/b-index.json').read_text())
+          assert len(index)==19
+          total=0
+          for item in index:
+              ss=item['id'].replace('ap-b-','')
+              report=json.loads(Path('audit/ocr',ss+'.json').read_text())
+              assert report['session']==ss
+              assert len(report['questions'])==11
+              assert all(q['ocrPages'] and q['visualStatus']=='NOT_REVIEWED' for q in report['questions'])
+              total+=11
+          assert total==209
+          print('COVERAGE: 209/209 archived big questions have OCR diagnostics; NO visual review claimed')
+          PY
+      - name: Publish diagnostic files, not corrections
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add audit/ocr/
+          if ! git diff --cached --quiet; then
+            git commit -m 'audit: record OCR-only evidence for 209 B questions (not verified)'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
