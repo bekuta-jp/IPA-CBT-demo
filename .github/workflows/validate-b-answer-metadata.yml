@@ -8,6 +8,8 @@ on:
       - 'b.js'
       - 'tools/validate_b_metadata.js'
       - 'tools/test_b_metadata_runtime.cjs'
+      - 'tools/check_b_reviewed_overrides.py'
+      - 'sets/b-reviewed-overrides.json'
       - '.github/workflows/validate-b-answer-metadata.yml'
 permissions:
   contents: read
@@ -22,3 +24,5 @@ jobs:
         run: node tools/validate_b_metadata.js
       - name: Cross-check 19 sets against actual Subject B application functions
         run: node tools/test_b_metadata_runtime.cjs
+      - name: Verify reviewed correction provenance against the source metadata
+        run: python tools/check_b_reviewed_overrides.py
