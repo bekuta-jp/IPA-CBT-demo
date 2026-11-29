@@ -2,7 +2,7 @@
   "schemaVersion": "ap-b-field-meta-v1",
   "setId": "ap-b-2024-spring",
   "revision": "automated-provisional-2026-11",
-  "reviewStatus": "unverified",
+  "reviewStatus": "partially_verified",
   "title": "2024年度 春期（旧午後・科目B）公式過去問・設問／小問別解答欄（自動仮分類）",
   "sourceAnswerUrl": "https://www.ipa.go.jp/shiken/mondai-kaiotu/m42obm000000afqx-att/2024r06h_ap_pm_ans.pdf",
   "notes": "IPA公式解答例に記載の設問・空欄ラベルを分割した暫定構造です。解答欄種別は参考表示であり、公式CBTの入力方法／選択肢数／文字数制限は未確認です。全設問LLM採点、機械採点なし。自動抽出の区切りが不明な設問は汎用の解答欄に戻ります。",
@@ -19,105 +19,145 @@
           "parent": "s1",
           "id": "s1-1",
           "label": "設問1",
-          "prompt": "原本の「設問1」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "解答群から一つ選び、記号で答える。",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "イ"
+          "reference": "イ",
+          "correct": [
+            "イ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2 (1) a",
-          "prompt": "原本の「設問2 (1) a」に対応する解答を入力してください。",
+          "prompt": "6字以内で用語を答える。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "ゼロトラスト"
+          "reference": "ゼロトラスト",
+          "maxLength": 6,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s2",
           "id": "s2-2",
           "label": "設問2 (2)",
-          "prompt": "原本の「設問2 (2)」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "指定字数以内で説明してください。",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
           "verified": false,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "セキュリティパッチ提供の調査及び適用の判断"
+          "reference": "セキュリティパッチ提供の調査及び適用の判断",
+          "maxLength": 25,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s3",
           "id": "s3-1",
           "label": "設問3 (1)",
-          "prompt": "原本の「設問3 (1)」に対応する解答を入力してください。",
-          "type": "long",
+          "prompt": "指定字数以内で説明してください。",
+          "type": "short",
           "formatCandidate": "free_text_candidate",
           "verified": false,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "・URL フィルタリング\n      ・業務上不要なサイトへの接続禁止"
+          "reference": "・URL フィルタリング\n      ・業務上不要なサイトへの接続禁止",
+          "maxLength": 15,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s3",
           "id": "s3-2",
           "label": "設問3 (2)",
-          "prompt": "原本の「設問3 (2)」に対応する解答を入力してください。",
+          "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
           "verified": false,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "セキュリティインシデントの発生を迅速に検知するため"
+          "reference": "セキュリティインシデントの発生を迅速に検知するため",
+          "maxLength": 30,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s3",
           "id": "s3-3",
           "label": "設問3 (3)",
-          "prompt": "原本の「設問3 (3)」に対応する解答を入力してください。",
-          "type": "short",
+          "prompt": "解答群から指定数を選び、記号で答える。",
+          "type": "multi",
           "formatCandidate": "multiple_choice_symbols_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ア,ウ"
+          "reference": "ア、ウ",
+          "correct": [
+            "ア",
+            "ウ"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s4",
           "id": "s4-1",
           "label": "設問4 (1)",
-          "prompt": "原本の「設問4 (1)」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "解答群から一つ選び、記号で答える。",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ア"
+          "reference": "ア",
+          "correct": [
+            "ア"
+          ],
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s4",
           "id": "s4-2",
           "label": "設問4 (2) b",
-          "prompt": "原本の「設問4 (2) b」に対応する解答を入力してください。",
-          "type": "short",
+          "prompt": "5字以内で用語を答える。",
+          "type": "word",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "多要素認証 又は  2 要素認証(多段階認証 又は  2 段階認証も可)"
+          "reference": "多要素認証 又は  2 要素認証(多段階認証 又は  2 段階認証も可)",
+          "maxLength": 5,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         }
       ]
     },
