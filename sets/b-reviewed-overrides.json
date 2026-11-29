@@ -6372,12 +6372,6 @@
           "maxLength": 15,
           "maxLengthVerified": true
         },
-        "s2-2": {
-          "type": "long",
-          "verified": true,
-          "grading": "llm",
-          "maxLengthVerified": false
-        },
         "s3-1": {
           "type": "word",
           "verified": true,
@@ -13496,12 +13490,6 @@
           "grading": "llm",
           "maxLength": 20,
           "maxLengthVerified": true
-        },
-        "s2-1": {
-          "type": "word",
-          "verified": true,
-          "grading": "llm",
-          "maxLengthVerified": false
         },
         "s2-2": {
           "type": "single",
