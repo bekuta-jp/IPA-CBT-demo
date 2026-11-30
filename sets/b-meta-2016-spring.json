@@ -145,12 +145,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "必要なポートだけ開ける。",
           "maxLength": 15,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -385,104 +389,180 @@
           "id": "s1-1",
           "label": "設問1 ア",
           "prompt": "原本の「設問1 ア」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "×"
+          "reference": "×",
+          "options": [
+            "○",
+            "×"
+          ],
+          "correct": [
+            "×"
+          ],
+          "sourcePages": [
+            1,
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s1",
           "id": "s1-2",
           "label": "設問1 イ",
           "prompt": "原本の「設問1 イ」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "×"
+          "reference": "×",
+          "options": [
+            "○",
+            "×"
+          ],
+          "correct": [
+            "×"
+          ],
+          "sourcePages": [
+            1,
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s1",
           "id": "s1-3",
           "label": "設問1 ウ",
           "prompt": "原本の「設問1 ウ」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "○"
+          "reference": "○",
+          "options": [
+            "○",
+            "×"
+          ],
+          "correct": [
+            "○"
+          ],
+          "sourcePages": [
+            1,
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s1",
           "id": "s1-4",
           "label": "設問1 エ",
           "prompt": "原本の「設問1 エ」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "single",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "○"
+          "reference": "○",
+          "options": [
+            "○",
+            "×"
+          ],
+          "correct": [
+            "○"
+          ],
+          "sourcePages": [
+            1,
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2 オ",
           "prompt": "原本の「設問2 オ」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "long",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "(k-1)×N+j"
+          "reference": "(k-1)×N+j",
+          "sourcePages": [
+            3,
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s3",
           "id": "s3-1",
           "label": "設問3 カ",
           "prompt": "原本の「設問3 カ」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "long",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "temp[c]と1 が等しい"
+          "reference": "temp[c]と1 が等しい",
+          "sourcePages": [
+            3,
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s3",
           "id": "s3-2",
           "label": "設問3 キ",
           "prompt": "原本の「設問3 キ」に対応する解答を入力してください。",
-          "type": "short",
+          "type": "long",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "( temp[i]と0 が等しい ) and ( e と3 が等しい )"
+          "reference": "( temp[i]と0 が等しい ) and ( e と3 が等しい )",
+          "sourcePages": [
+            3,
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s3",
           "id": "s3-3",
           "label": "設問3 ク",
           "prompt": "原本の「設問3 ク」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "long",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "m[i] ← 1"
+          "reference": "m[i] ← 1",
+          "sourcePages": [
+            3,
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s4",
@@ -506,11 +586,19 @@
           "prompt": "原本の「設問5 (1) ケ」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
-          "allowedChars": "any",
-          "reference": "2"
+          "allowedChars": "digits",
+          "reference": "2",
+          "correct": [
+            "2"
+          ],
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）"
         },
         {
           "parent": "s5",
@@ -568,14 +656,22 @@
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2 (1) a",
-          "prompt": "原本の「設問2 (1) a」に対応する解答を入力してください。",
+          "prompt": "小数第1位まで答える。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "1.0"
+          "reference": "1.0",
+          "correct": [
+            "1.0"
+          ],
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s2",
@@ -584,11 +680,19 @@
           "prompt": "原本の「設問2 (2)」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
-          "allowedChars": "any",
-          "reference": "4"
+          "allowedChars": "digits",
+          "reference": "4",
+          "correct": [
+            "4"
+          ],
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s3",
@@ -622,14 +726,22 @@
           "parent": "s3",
           "id": "s3-2",
           "label": "設問3 (2)",
-          "prompt": "原本の「設問3 (2)」に対応する解答を入力してください。",
+          "prompt": "本数を数字で答える。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
-          "allowedChars": "any",
-          "reference": "3(本)"
+          "allowedChars": "digits",
+          "reference": "3",
+          "correct": [
+            "3"
+          ],
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）"
         },
         {
           "parent": "s4",
@@ -787,7 +899,7 @@
           "verified": true,
           "grading": "llm",
           "reference": "部署2サーバ",
-          "prompt": "PC1から利用できなかったサーバを、図2中の名称で答える。",
+          "prompt": "ARPフレームが到達するサーバ名を図2中の名称で答える。",
           "maxLengthVerified": false,
           "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
@@ -811,11 +923,16 @@
           "prompt": "原本の「設問3 (2) e」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "VLAN10"
+          "reference": "VLAN10",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s3",
@@ -824,11 +941,16 @@
           "prompt": "原本の「設問3 (2) f」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "VLAN20"
+          "reference": "VLAN20",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s4",
@@ -1012,14 +1134,22 @@
           "parent": "s1",
           "id": "s1-1",
           "label": "設問1 (1)",
-          "prompt": "原本の「設問1 (1)」に対応する解答を入力してください。",
+          "prompt": "秒数を小数第1位まで答える。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "0.7(秒)"
+          "reference": "0.7",
+          "correct": [
+            "0.7"
+          ],
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s1",
@@ -1074,11 +1204,16 @@
           "prompt": "原本の「設問2 (1)」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "タッチパネルタスク"
+          "reference": "タッチパネルタスク",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s2",
@@ -1087,11 +1222,16 @@
           "prompt": "原本の「設問2 (2)」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "タッチされた座標情報"
+          "reference": "タッチされた座標情報",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s3",
@@ -1115,11 +1255,16 @@
           "prompt": "原本の「設問4」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "有効なボタンの座標情報"
+          "reference": "有効なボタンの座標情報",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         }
       ]
     },
@@ -1246,13 +1391,38 @@
           "id": "s3-1",
           "label": "設問3",
           "prompt": "原本の「設問3」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "multi",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "決済番号取得,決済情報通知"
+          "reference": "決済番号取得,決済情報通知",
+          "options": [
+            "決済方法選択",
+            "カード情報入力",
+            "カード情報送信",
+            "商品発送",
+            "再決済依頼",
+            "決済番号取得",
+            "決済情報通知",
+            "コンビニ支払",
+            "入金データ確認",
+            "エラーファイル作成",
+            "入金期限確認",
+            "購入取消"
+          ],
+          "correct": [
+            "決済番号取得",
+            "決済情報通知"
+          ],
+          "sourcePages": [
+            1,
+            2,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s4",

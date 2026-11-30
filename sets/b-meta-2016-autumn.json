@@ -91,12 +91,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "漏えいしても元の指紋全体を再現できないから",
           "maxLength": 25,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -106,12 +110,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "個人情報と指紋情報を物理的に分けて管理できる",
           "maxLength": 30,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -121,12 +129,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "誤って他人を本人と認識する確率が低い",
           "maxLength": 30,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -681,17 +693,132 @@
           "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
-          "parent": "s2",
-          "id": "s2-2",
-          "label": "設問2 (2)",
-          "prompt": "原本の「設問2 (2)」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
-          "allowedChars": "any",
-          "reference": "送信元IP アドレス サブネットマスク  宛先IP アドレス サブネットマスク\n               10.21.0.0            255.255.0.0          10.141.0.0           255.255.0.0\n               10.141.0.0           255.255.0.0          10.21.0.0            255.255.0.0"
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s2",
+          "id": "s2-2-r1c1",
+          "label": "設問2 (2) 組合せ1 送信元IPアドレス",
+          "type": "word",
+          "reference": "10.21.0.0",
+          "prompt": "組合せ1の送信元IPアドレスをドット付き10進表記で答える。組合せの順序は問わない。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
+        },
+        {
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s2",
+          "id": "s2-2-r1c2",
+          "label": "設問2 (2) 組合せ1 送信元サブネットマスク",
+          "type": "word",
+          "reference": "255.255.0.0",
+          "prompt": "組合せ1の送信元サブネットマスクをドット付き10進表記で答える。組合せの順序は問わない。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
+        },
+        {
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s2",
+          "id": "s2-2-r1c3",
+          "label": "設問2 (2) 組合せ1 宛先IPアドレス",
+          "type": "word",
+          "reference": "10.141.0.0",
+          "prompt": "組合せ1の宛先IPアドレスをドット付き10進表記で答える。組合せの順序は問わない。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
+        },
+        {
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s2",
+          "id": "s2-2-r1c4",
+          "label": "設問2 (2) 組合せ1 宛先サブネットマスク",
+          "type": "word",
+          "reference": "255.255.0.0",
+          "prompt": "組合せ1の宛先サブネットマスクをドット付き10進表記で答える。組合せの順序は問わない。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
+        },
+        {
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s2",
+          "id": "s2-2-r2c1",
+          "label": "設問2 (2) 組合せ2 送信元IPアドレス",
+          "type": "word",
+          "reference": "10.141.0.0",
+          "prompt": "組合せ2の送信元IPアドレスをドット付き10進表記で答える。組合せの順序は問わない。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
+        },
+        {
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s2",
+          "id": "s2-2-r2c2",
+          "label": "設問2 (2) 組合せ2 送信元サブネットマスク",
+          "type": "word",
+          "reference": "255.255.0.0",
+          "prompt": "組合せ2の送信元サブネットマスクをドット付き10進表記で答える。組合せの順序は問わない。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
+        },
+        {
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s2",
+          "id": "s2-2-r2c3",
+          "label": "設問2 (2) 組合せ2 宛先IPアドレス",
+          "type": "word",
+          "reference": "10.21.0.0",
+          "prompt": "組合せ2の宛先IPアドレスをドット付き10進表記で答える。組合せの順序は問わない。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
+        },
+        {
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s2",
+          "id": "s2-2-r2c4",
+          "label": "設問2 (2) 組合せ2 宛先サブネットマスク",
+          "type": "word",
+          "reference": "255.255.0.0",
+          "prompt": "組合せ2の宛先サブネットマスクをドット付き10進表記で答える。組合せの順序は問わない。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）"
         },
         {
           "parent": "s3",
@@ -907,26 +1034,36 @@
           "id": "s2-1",
           "label": "設問2 (1) a",
           "prompt": "原本の「設問2 (1) a」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "輝度設定コマンドを送信"
+          "reference": "輝度設定コマンドを送信",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s2",
           "id": "s2-2",
           "label": "設問2 (1) b",
           "prompt": "原本の「設問2 (1) b」に対応する解答を入力してください。",
-          "type": "word",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "計測終了コマンドを送信"
+          "reference": "計測終了コマンドを送信",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）"
         },
         {
           "parent": "s2",
@@ -1084,11 +1221,16 @@
           "prompt": "原本の「設問2 d」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "施設名"
+          "reference": "施設名",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s2",
@@ -1097,11 +1239,16 @@
           "prompt": "原本の「設問2 e」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "会員氏名"
+          "reference": "会員氏名",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
           "parent": "s3",
@@ -1159,17 +1306,46 @@
           "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         },
         {
-          "parent": "s4",
-          "id": "s4-2",
-          "label": "設問4 (2)",
-          "prompt": "原本の「設問4 (2)」に対応する解答を入力してください。",
-          "type": "long",
-          "formatCandidate": "free_text_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
-          "allowedChars": "any",
-          "reference": "分割 4\n       理由 データ結合のモジュールに分割でき,再利用やカスタマイズが容易と\n          なるから"
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s4",
+          "id": "s4-2-boundary",
+          "label": "設問4 (2) 分割",
+          "type": "single",
+          "options": [
+            "①",
+            "②",
+            "③",
+            "④"
+          ],
+          "correct": [
+            "④"
+          ],
+          "reference": "④",
+          "prompt": "分割位置を図5の番号から選ぶ。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
+        },
+        {
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": true,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "parent": "s4",
+          "id": "s4-2-reason",
+          "label": "設問4 (2) 理由",
+          "type": "short",
+          "maxLength": 40,
+          "reference": "データ結合のモジュールに分割でき，再利用やカスタマイズが容易となるから",
+          "prompt": "分割の理由を40字以内で述べる。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）"
         }
       ]
     },
