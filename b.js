@@ -136,7 +136,7 @@ function captureAnswerDrafts(){
  if(!started||completed)return;
  for(const binding of renderedTextInputs.values()){
   // A navigation or timeout may precede compositionend; retain the visible draft.
-  captureTextInput(binding,!binding.composing);
+  captureTextInput(binding,false);
  }
 }
 function bindTextAnswer(el,field){
@@ -149,8 +149,8 @@ function bindTextAnswer(el,field){
  el.oncompositionstart=()=>{binding.composing=true};
  el.oninput=event=>{if(event?.isComposing)binding.composing=true;captureTextInput(binding,!binding.composing);save()};
  el.oncompositionend=()=>{binding.composing=false;captureTextInput(binding,true);save()};
- el.onblur=()=>{captureTextInput(binding,!binding.composing);save()};
- el.onchange=()=>{captureTextInput(binding,!binding.composing);save()};
+ el.onblur=()=>{captureTextInput(binding,false);save()};
+ el.onchange=()=>{captureTextInput(binding,false);save()};
 }
 function refreshReviewControls(q){
  for(const el of $('answers').querySelectorAll('[data-review]')){
