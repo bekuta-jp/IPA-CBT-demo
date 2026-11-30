@@ -15452,6 +15452,32 @@
           "maxLengthVerified": false
         }
       },
+      "7": {
+        "s4-4": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "prompt": "設問4 (2) ①の時間を秒単位で、小数第2位まで答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の数値・丸め指定を確認。練習用の1行入力。公式解答例の再取得ができなかったため、自動採点は保留。"
+        },
+        "s4-5": {
+          "type": "word",
+          "verified": true,
+          "grading": "llm",
+          "maxLengthVerified": false,
+          "prompt": "設問4 (2) ②の時間を秒単位で、小数第2位まで答える。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の数値・丸め指定を確認。練習用の1行入力。公式解答例の再取得ができなかったため、自動採点は保留。"
+        }
+      },
       "8": {
         "s2-1": {
           "type": "multi",
