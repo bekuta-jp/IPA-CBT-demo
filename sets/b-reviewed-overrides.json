@@ -15413,6 +15413,261 @@
       }
     },
     "ap-b-2025-spring": {
+      "1": {
+        "s1-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。",
+          "prompt": "下線①の調査方法の名称を片仮名12字以内で答えてください。",
+          "allowedChars": "katakana"
+        },
+        "s2-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s4-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s4-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s5-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        }
+      },
+      "2": {
+        "s1-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s1-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-4": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        }
+      },
+      "3": {
+        "s1-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-4": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-5": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-6": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-7": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-8": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        }
+      },
+      "4": {
+        "s1-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s1-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s1-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s1-4": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s1-5": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-4": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        }
+      },
       "5": {
         "s1-1": {
           "type": "short",
@@ -15442,6 +15697,62 @@
             "エ"
           ],
           "reference": "ウ"
+        },
+        "s1-4": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-4": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       },
       "6": {
@@ -15450,6 +15761,70 @@
           "verified": true,
           "grading": "llm",
           "maxLengthVerified": false
+        },
+        "s1-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。",
+          "prompt": "図1の凡例に従い、商品とキャンペーン商品の関連を記号又は文章で答えてください。"
+        },
+        "s2-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s4-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       },
       "7": {
@@ -15476,6 +15851,78 @@
             6
           ],
           "formatBasis": "原本の数値・丸め指定を確認。練習用の1行入力。公式解答例の再取得ができなかったため、自動採点は保留。"
+        },
+        "s1-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s4-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s4-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s4-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       },
       "8": {
@@ -15496,6 +15943,197 @@
           "reference": "運用担当者、開発担当者",
           "maxLengthVerified": false,
           "prompt": "表1の関係者から、出力機能を利用すべき関係者を全て選ぶ。"
+        },
+        "s1-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s1-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s1-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s4-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s4-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s5-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s5-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s5-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        }
+      },
+      "9": {
+        "s1-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s1-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。",
+          "prompt": "空欄aの社名を英字1字で答えてください。",
+          "allowedChars": "alphabet"
+        },
+        "s2-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-4": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s3-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        }
+      },
+      "10": {
+        "s1-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s1-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-1": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-2": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-3": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-4": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
+        },
+        "s2-5": {
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       },
       "11": {
