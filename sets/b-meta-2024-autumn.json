@@ -171,7 +171,7 @@
           "parent": "s6",
           "id": "s6-2",
           "label": "設問6 (2) c",
-          "prompt": "指数を用いて答える。70の4乗を表す式。",
+          "prompt": "空欄cに入れる適切な数を、x^yのような指数を用いた表記で答える。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
           "verified": true,
