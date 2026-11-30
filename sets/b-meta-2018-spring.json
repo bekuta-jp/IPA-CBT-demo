@@ -142,12 +142,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "・特定の文字列に変更された拡張子のファイルが他のPC やサーバにないこと\n      ・最新のウイルス定義ファイルで,当該マルウェアが他に検出されないこと\n       ・他のPC やサーバでマルウェアによる警告メッセージが表示されないこと",
           "maxLength": 40,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -157,12 +161,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "・ウイルス定義ファイルのバージョンが最新であること\n      ・ウイルス定義ファイルの更新日時が最新であること\n       ・社内LAN に接続し,手動でウイルス定義ファイルを更新したこと",
           "maxLength": 30,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -218,12 +226,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "free_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "・バックアップの時だけ共有ディスク装置を接続する。\n       ・バックアップ時以外は社内LAN から切り離す。",
           "maxLength": 30,
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         }
       ]

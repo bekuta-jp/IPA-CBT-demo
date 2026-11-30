@@ -120,12 +120,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "入室状態となっている人が再度入室しようとした場合",
           "maxLength": 30,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -135,12 +139,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "監視カメラを設置して来訪者の行動を記録する。",
           "maxLength": 25,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -150,12 +158,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "複合機の側に行かないと用紙への印刷ができないから",
           "maxLength": 30,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -178,10 +190,14 @@
           "type": "short",
           "reference": "秘密書類の持出し",
           "grading": "llm",
-          "verified": false,
+          "verified": true,
           "maxLength": 15,
           "maxLengthVerified": true,
           "prompt": "貸与によって低減できる不正行為を15字以内で答える。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         }
       ]

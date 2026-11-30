@@ -81,12 +81,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "削除された暗号化鍵で暗号化されたバックアップデータを復号できない。",
           "maxLength": 40,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -96,12 +100,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "会員番号となり得る全数字列を同じハッシュ関数で変換して突き合わせる。",
           "maxLength": 35,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {

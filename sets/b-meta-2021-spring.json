@@ -68,12 +68,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "顧客がR 社の偽サイトに誘導されたから",
           "maxLength": 20,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {

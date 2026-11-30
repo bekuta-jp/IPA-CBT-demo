@@ -24,12 +24,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "ハッシュ値からパスワードの割出しは難しい。",
           "maxLength": 25,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -151,12 +155,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "会員テーブルの窃取だけではペッパーを得ることができないから",
           "maxLength": 35,
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
@@ -1374,14 +1382,20 @@
           "parent": "s3",
           "id": "s3-4",
           "label": "設問3 (3) c",
-          "prompt": "原本の「設問3 (3) c」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "空欄cに入る字句を15字以内で答える。",
+          "type": "short",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false,
+          "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "顧客への体験価値の提供"
+          "reference": "顧客への体験価値の提供",
+          "maxLength": 15,
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）"
         }
       ]
     },

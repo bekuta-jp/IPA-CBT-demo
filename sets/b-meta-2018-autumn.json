@@ -75,11 +75,16 @@
           "prompt": "原本の「設問1 (2) c」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "診3"
+          "reference": "診3",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s2",
@@ -142,11 +147,16 @@
           "prompt": "原本の「設問2 (2) f」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "FW"
+          "reference": "FW",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s2",
@@ -155,11 +165,16 @@
           "prompt": "原本の「設問2 (2) g」に対応する解答を入力してください。",
           "type": "word",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "Web サーバ"
+          "reference": "Web サーバ",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s2",
@@ -227,12 +242,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
-          "reference": "たい      危殆化していない暗号化通信方式を採用するため",
+          "reference": "危殆化していない暗号化通信方式を採用するため",
           "maxLength": 30,
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         }
       ]

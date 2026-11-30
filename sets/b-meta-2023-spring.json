@@ -42,27 +42,64 @@
           "parent": "s1",
           "id": "s1-2",
           "label": "設問1 (2) a",
-          "prompt": "原本の「設問1 (2) a」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "表1の項番を選ぶ。",
+          "type": "dropdown",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "5"
+          "reference": "5",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correct": [
+            "5"
+          ],
+          "sourcePages": [
+            2,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s2",
           "id": "s2-1",
           "label": "設問2 (1)",
-          "prompt": "原本の「設問2 (1)」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "表3の項番を選ぶ。",
+          "type": "dropdown",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "5"
+          "reference": "5",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correct": [
+            "5"
+          ],
+          "sourcePages": [
+            3,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s2",
@@ -114,40 +151,88 @@
           "parent": "s3",
           "id": "s3-2",
           "label": "設問3 (2) b",
-          "prompt": "原本の「設問3 (2) b」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "表3の項番を選ぶ。bとcの順序は問わない。",
+          "type": "dropdown",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "3"
+          "reference": "3",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "sourcePages": [
+            3,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s3",
           "id": "s3-3",
           "label": "設問3 (2) c",
-          "prompt": "原本の「設問3 (2) c」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "表3の項番を選ぶ。bとcの順序は問わない。",
+          "type": "dropdown",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "6"
+          "reference": "6",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "sourcePages": [
+            3,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s3",
           "id": "s3-4",
           "label": "設問3 (2) d",
-          "prompt": "原本の「設問3 (2) d」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "表3の項番を選ぶ。bとcの順序は問わない。",
+          "type": "dropdown",
           "formatCandidate": "short_entry_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "5"
+          "reference": "5",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "sourcePages": [
+            3,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s3",
@@ -177,14 +262,29 @@
           "parent": "s4",
           "id": "s4-1",
           "label": "設問4 (1)",
-          "prompt": "原本の「設問4 (1)」に対応する解答を入力してください。",
-          "type": "word",
+          "prompt": "図1の記号を選ぶ。",
+          "type": "single",
           "formatCandidate": "choice_symbol_candidate",
-          "verified": false,
-          "grading": "llm",
+          "verified": true,
+          "grading": "exact",
           "maxLengthVerified": false,
           "allowedChars": "any",
-          "reference": "ア"
+          "reference": "ア",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ア"
+          ],
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         },
         {
           "parent": "s4",
@@ -193,12 +293,16 @@
           "prompt": "指定字数以内で説明してください。",
           "type": "short",
           "formatCandidate": "one_line_text_candidate",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLengthVerified": true,
           "allowedChars": "any",
           "reference": "PC から切り離して保管する。",
           "maxLength": 20,
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
           "reviewedSource": "IPA公開問題冊子の設問画像（問1）"
         }
       ]
