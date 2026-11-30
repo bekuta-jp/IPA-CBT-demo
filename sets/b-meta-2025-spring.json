@@ -1,14 +1,14 @@
 {
   "schemaVersion": "ap-b-field-meta-v1",
   "setId": "ap-b-2025-spring",
-  "revision": "2026-11-29-all-exam-source-review",
+  "revision": "2026-11-30-source-instruction-audit",
   "title": "2025年春期 旧午後問題・設問/小問別解答欄（試験運用）",
   "sources": {
     "question": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_pm_qs.pdf",
     "answer": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_pm_ans.pdf",
     "operationGuide": "https://cbt-s.com/examinee/files/examination/17907371471.pdf"
   },
-  "note": "IPA旧午後の解答要求に合わせた練習用解答欄。文字数制限は原本に明記されたものだけを確認済みとする。問11設問3は独立3欄。汎用欄はメタデータ欠落時に使用する。",
+  "note": "IPA旧午後の解答要求に合わせた練習用解答欄。文字数制限は原本に明記されたものだけを確認済みとする。問11設問3は独立3欄。汎用欄はメタデータ欠落時に使用する。 全97欄について原本の設問指示を再照合済み。公式解答例PDFの再取得に失敗したため、今回は既存解答の全件再転記は行っていない。",
   "questions": {
     "1": {
       "completeGroups": [
@@ -23,7 +23,7 @@
           "parent": "s1",
           "id": "s1-1",
           "label": "設問1 調査方法",
-          "prompt": "公式問題冊子の設問1 調査方法に対応する解答を入力してください。",
+          "prompt": "下線①の調査方法の名称を片仮名12字以内で答えてください。",
           "type": "word",
           "reference": "デジタルフォレンジックス",
           "verified": true,
@@ -32,7 +32,13 @@
           "maxLengthVerified": true,
           "correct": [
             "デジタルフォレンジックス"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。",
+          "allowedChars": "katakana"
         },
         {
           "parent": "s2",
@@ -56,7 +62,12 @@
           ],
           "correct": [
             "オ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -80,7 +91,12 @@
           ],
           "correct": [
             "ウ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -92,7 +108,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 15,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -104,7 +125,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 25,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s4",
@@ -116,7 +142,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 30,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s4",
@@ -128,7 +159,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 20,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s5",
@@ -148,7 +184,12 @@
           ],
           "correct": [
             "ア"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問1）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       ]
     },
@@ -169,7 +210,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 15,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s1",
@@ -184,7 +230,12 @@
           "maxLengthVerified": true,
           "correct": [
             "シナジー"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -204,7 +255,12 @@
           ],
           "correct": [
             "イ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -224,7 +280,12 @@
           ],
           "correct": [
             "ウ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -236,7 +297,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 35,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -256,7 +322,12 @@
           ],
           "correct": [
             "イ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -268,7 +339,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 30,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -280,7 +356,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 15,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -292,7 +373,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 10,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問2）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       ]
     },
@@ -311,7 +397,12 @@
           "reference": "{{8, 6, 7}, {2, 9, 4}, {3, 5, 1}}",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -322,7 +413,12 @@
           "reference": "explore_queue.isEmpty()",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -333,7 +429,12 @@
           "reference": "poll()",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -344,7 +445,12 @@
           "reference": "direction[i][1]",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -355,7 +461,12 @@
           "reference": "board_size",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -366,7 +477,12 @@
           "reference": "direction[i][2]",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -377,7 +493,12 @@
           "reference": "checkGoal(new_state.board, goal_board)",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -388,7 +509,12 @@
           "reference": "add(new_state)",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -399,7 +525,12 @@
           "reference": "add(new_state.board)",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問3）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       ]
     },
@@ -418,7 +549,12 @@
           "reference": "BEMSゲートウェイ",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s1",
@@ -438,7 +574,12 @@
           ],
           "correct": [
             "イ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s1",
@@ -458,7 +599,12 @@
           ],
           "correct": [
             "ウ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s1",
@@ -482,7 +628,12 @@
           ],
           "correct": [
             "エ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s1",
@@ -506,7 +657,12 @@
           ],
           "correct": [
             "ク"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -526,7 +682,12 @@
           ],
           "correct": [
             "ア"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -541,7 +702,12 @@
           "correct": [
             "22"
           ],
-          "allowedChars": "digits"
+          "allowedChars": "digits",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -556,7 +722,12 @@
           "correct": [
             "900"
           ],
-          "allowedChars": "digits"
+          "allowedChars": "digits",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -576,7 +747,12 @@
           ],
           "correct": [
             "ウ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問4）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       ]
     },
@@ -651,7 +827,13 @@
           ],
           "correct": [
             "エ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -662,7 +844,13 @@
           "reference": "nslookup",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -682,7 +870,13 @@
           ],
           "correct": [
             "ウ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -693,7 +887,13 @@
           "reference": "ファイルサーバ",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -704,7 +904,13 @@
           "reference": "SNMPトラップ",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -715,7 +921,13 @@
           "reference": "トラフィック量が800 Mビット/秒を超える",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -735,7 +947,13 @@
           ],
           "correct": [
             "ウ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問5）",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       ]
     },
@@ -763,12 +981,19 @@
           "parent": "s1",
           "id": "s1-2",
           "label": "設問1 b",
-          "prompt": "公式問題冊子の設問1 bに対応する解答を入力してください。",
+          "prompt": "図1の凡例に従い、商品とキャンペーン商品の関連を記号又は文章で答えてください。",
           "type": "word",
           "reference": "→",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -779,7 +1004,14 @@
           "reference": "FROM",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -790,7 +1022,14 @@
           "reference": "LEFT OUTER JOIN",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -801,7 +1040,14 @@
           "reference": "SUM(M.商品個数 * S.商品原価)",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -812,7 +1058,14 @@
           "reference": "AND U.キャンペーン種別 = 'H'",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -823,7 +1076,14 @@
           "reference": "ORDER BY 売上実績数 DESC",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s4",
@@ -835,7 +1095,14 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 35,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問6）",
+          "sourcePages": [
+            2,
+            3,
+            4
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       ]
     },
@@ -865,7 +1132,13 @@
           ],
           "correct": [
             "ウ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -876,7 +1149,13 @@
           "reference": "0.1km/時未満が一定時間継続",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -887,7 +1166,13 @@
           "reference": "位置情報",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -898,7 +1183,13 @@
           "reference": "停止中",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -909,7 +1200,13 @@
           "reference": "メイン",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -920,7 +1217,13 @@
           "reference": "電動KBの状態",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s4",
@@ -941,7 +1244,13 @@
           ],
           "correct": [
             "エ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s4",
@@ -962,7 +1271,13 @@
           ],
           "correct": [
             "オ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s4",
@@ -983,7 +1298,13 @@
           ],
           "correct": [
             "ア"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            5,
+            6
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s4",
@@ -1037,7 +1358,13 @@
           "reference": "継承",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s1",
@@ -1048,7 +1375,13 @@
           "reference": "ID",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s1",
@@ -1059,7 +1392,13 @@
           "reference": "ログイン認証の判定結果",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1102,7 +1441,13 @@
           ],
           "correct": [
             "イ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -1123,7 +1468,13 @@
           ],
           "correct": [
             "エ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s4",
@@ -1134,7 +1485,13 @@
           "reference": "エラーメッセージ表示",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s4",
@@ -1146,7 +1503,13 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 20,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s5",
@@ -1157,7 +1520,13 @@
           "reference": "AbstractController",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s5",
@@ -1168,7 +1537,13 @@
           "reference": "クラス名",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s5",
@@ -1180,7 +1555,13 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 20,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問8）",
+          "sourcePages": [
+            1,
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       ]
     },
@@ -1201,13 +1582,18 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 25,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s1",
           "id": "s1-2",
           "label": "設問1 (2) a",
-          "prompt": "公式問題冊子の設問1 (2) aに対応する解答を入力してください。",
+          "prompt": "空欄aの社名を英字1字で答えてください。",
           "type": "word",
           "reference": "K",
           "verified": true,
@@ -1217,7 +1603,12 @@
           "correct": [
             "K"
           ],
-          "allowedChars": "alphanumeric"
+          "allowedChars": "alphabet",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1232,7 +1623,12 @@
           "correct": [
             "41"
           ],
-          "allowedChars": "digits"
+          "allowedChars": "digits",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1244,7 +1640,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 20,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1264,7 +1665,12 @@
           ],
           "correct": [
             "エ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1284,7 +1690,12 @@
           ],
           "correct": [
             "イ"
-          ]
+          ],
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -1299,7 +1710,12 @@
           "correct": [
             "1"
           ],
-          "allowedChars": "digits"
+          "allowedChars": "digits",
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s3",
@@ -1311,7 +1727,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 25,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問9）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       ]
     },
@@ -1331,7 +1752,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 25,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s1",
@@ -1343,7 +1769,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 15,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1355,7 +1786,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 15,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1367,7 +1803,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 20,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1379,7 +1820,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 20,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1391,7 +1837,12 @@
           "verified": true,
           "grading": "llm",
           "maxLength": 25,
-          "maxLengthVerified": true
+          "maxLengthVerified": true,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         },
         {
           "parent": "s2",
@@ -1402,7 +1853,12 @@
           "reference": "キャパシティ計画",
           "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問10）",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "原本の設問指示・解答箇所・選択肢・指定字数を目視照合。入力UIは旧紙試験に対応する練習用設定。"
         }
       ]
     },
