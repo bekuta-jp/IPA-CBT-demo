@@ -75,7 +75,9 @@ def main():
         assert gotReview==expectedReview,(sid,gotReview,expectedReview)
     assert total['bigQuestions']==209
     assert total['reviewed']==sum(len(v) for s in manual['sessions'].values() for v in s.values())+sum(len(children) for blocks in manual.get('fieldSplits',{}).values() for splits in blocks.values() for children in splits.values())
-    assert total['reviewed']>=144
+    # Archived 19-paper baseline after 2026-11-30 source-instruction review.
+    assert total['reviewed']==total['fields'], 'Archived field lacks source provenance'
+    assert total['verifiedType']==total['fields'], 'Archived field format review regressed'
     print('QA COMPLETE',json.dumps(total,ensure_ascii=False))
     print('NOTE: structural validation is NOT a full visual review of all question scans')
 
