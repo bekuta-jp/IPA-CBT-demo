@@ -12,6 +12,7 @@ on:
       - 'sets/b-index.json'
       - 'sets/b-meta-2025-spring.json'
       - 'tools/validate_subject_b.py'
+      - 'tools/test_b_answer_persistence.js'
       - 'tools/test_subject_b_metadata.js'
       - 'tools/validate_subject_b_metadata.py'
       - '.github/workflows/validate-subject-b.yml'
@@ -33,3 +34,5 @@ jobs:
         run: |
           python tools/validate_subject_b_metadata.py
           node tools/test_subject_b_metadata.js
+      - name: Verify answer persistence across IME and navigation
+        run: node tools/test_b_answer_persistence.js
