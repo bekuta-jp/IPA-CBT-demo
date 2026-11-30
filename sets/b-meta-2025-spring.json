@@ -8,7 +8,7 @@
     "answer": "https://www.ipa.go.jp/shiken/mondai-kaiotu/nl10bi0000009lh8-att/2025r07h_ap_pm_ans.pdf",
     "operationGuide": "https://cbt-s.com/examinee/files/examination/17907371471.pdf"
   },
-  "note": "解答例はIPA公表のもの。専用欄は解答形式と小問対応が確認できた範囲で設定。未確認の入力文字数を本番の文字数と誤認させない。問11設問3は汎用欄として保持。自動採点は選択肢・一意に定まる数値/語句に限定。",
+  "note": "IPA旧午後の解答要求に合わせた練習用解答欄。文字数制限は原本に明記されたものだけを確認済みとする。問11設問3は独立3欄。汎用欄はメタデータ欠落時に使用する。",
   "questions": {
     "1": {
       "completeGroups": [
@@ -989,23 +989,33 @@
           "parent": "s4",
           "id": "s4-4",
           "label": "設問4 (2) 1",
-          "prompt": "公式問題冊子の設問4 (2) 1に対応する解答を入力してください。",
+          "prompt": "設問4 (2) ①の時間を秒単位で、小数第2位まで答える。",
           "type": "word",
           "reference": "0.40",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の数値・丸め指定を確認。練習用の1行入力。公式解答例の再取得ができなかったため、自動採点は保留。"
         },
         {
           "parent": "s4",
           "id": "s4-5",
           "label": "設問4 (2) 2",
-          "prompt": "公式問題冊子の設問4 (2) 2に対応する解答を入力してください。",
+          "prompt": "設問4 (2) ②の時間を秒単位で、小数第2位まで答える。",
           "type": "word",
           "reference": "2.54",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "maxLengthVerified": false
+          "maxLengthVerified": false,
+          "reviewedSource": "IPA公開問題冊子の設問画像（問7）",
+          "sourcePages": [
+            6
+          ],
+          "formatBasis": "原本の数値・丸め指定を確認。練習用の1行入力。公式解答例の再取得ができなかったため、自動採点は保留。"
         }
       ]
     },
