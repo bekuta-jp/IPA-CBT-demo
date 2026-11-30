@@ -1,7 +1,7 @@
 {
   "schemaVersion": "ap-b-reviewed-overrides-v1",
   "basis": "IPA公式公開の旧午後問題冊子・各回の問1の設問画像を目視確認。2024年秋期は公式解答例PDFも照合。",
-  "scope": "2016〜2025年の実施済み18回の問1で画像を直接照合。2025年春期の既存試験運用は別メタデータに保存。その他の設問は未検証のまま。 2018年秋期問1の下線①・②、2021年秋期問1の空欄d・短文も個別欄に分離。 2025年春期問11・設問3（e, f, g）について問題冊子67ページを直接確認し、5/15/10字制限を追加。 2016年春期問2〜11について、公式原本の設問ページを直接確認し、形式・制限・小問分割を補正。 2016年秋期の問2〜問11原本画像の設問・選択肢・文字数指定を直接照合し補正。 2017年春期の問2〜問11の設問ページを直接比較し、選択数・字数制限・複数回答の分割を補正。 2017年秋期問2〜問11も問題冊子の設問ページを直接比較して入力形式・文字数・複合解答欄を補正。 2018年春期問2～11も公式問題画像の設問ページを直接比較し、入力形式、文字数、複合欄を補正。 2018年秋期問2〜11は公式原本の設問ページを視覚的に確認し、選択数・記述字数と入力形式を照合。 2019年春期問2〜問11の設問画像を視覚的に確認し、選択形式・文字数・複合欄を修正。 2019年秋期問2〜問11の原本設問ページを比較し、文字数と選択方式、複合回答欄を補正。 2020年10月期問2〜11の原本設問ページを直接確認し、選択式・字数・複合解答欄を修正。 2021年春期問2〜11を原本設問ページで目視確認し、文字数・複数選択・選択肢・複合解答を補正。 2021年秋期問2〜11を問題原本の設問ページと照合し、解答形式・制限文字数・複合回答欄を修正。 2022年春期問2〜11の設問画像を直接確認し、解答形式、字数、分割欄を補正。 2022年秋期問2〜11の設問ページを原本画像で照合。選択・字数・複合欄を補正。 2023年春期問2〜11の設問画像で解答種類・字数・複合回答欄を直接確認。 2023年秋期問2〜11を原本設問画像で照合し、選択式・文字数制限・複合欄を修正。 2024年度春期の問2〜11を原本設問画像と照合し、選択式、字数制限、複合欄の対応を補正。 2024年秋期問2〜11を原本問題画像で照合。複数選択、文字数、記述・数値の分割を更新。 2025年春期問2～11を原本と照合し、問5の35字・四択、問8の複数選択、問11の5/10/5/10字制限を補正。 2025年秋期問2〜11の解答欄を原本問題画像と照合し、選択式・文字数・複合回答を補正。 2026-11-30再照合：2016年春秋・2017年春の残存未検証欄を問題画像と公式解答例で確認。旧紙試験の解答要求から練習用コントロールに対応付け、実CBTの表示とは区別する。",
+  "scope": "2016〜2025年の実施済み18回の問1で画像を直接照合。2025年春期の既存試験運用は別メタデータに保存。その他の設問は未検証のまま。 2018年秋期問1の下線①・②、2021年秋期問1の空欄d・短文も個別欄に分離。 2025年春期問11・設問3（e, f, g）について問題冊子67ページを直接確認し、5/15/10字制限を追加。 2016年春期問2〜11について、公式原本の設問ページを直接確認し、形式・制限・小問分割を補正。 2016年秋期の問2〜問11原本画像の設問・選択肢・文字数指定を直接照合し補正。 2017年春期の問2〜問11の設問ページを直接比較し、選択数・字数制限・複数回答の分割を補正。 2017年秋期問2〜問11も問題冊子の設問ページを直接比較して入力形式・文字数・複合解答欄を補正。 2018年春期問2～11も公式問題画像の設問ページを直接比較し、入力形式、文字数、複合欄を補正。 2018年秋期問2〜11は公式原本の設問ページを視覚的に確認し、選択数・記述字数と入力形式を照合。 2019年春期問2〜問11の設問画像を視覚的に確認し、選択形式・文字数・複合欄を修正。 2019年秋期問2〜問11の原本設問ページを比較し、文字数と選択方式、複合回答欄を補正。 2020年10月期問2〜11の原本設問ページを直接確認し、選択式・字数・複合解答欄を修正。 2021年春期問2〜11を原本設問ページで目視確認し、文字数・複数選択・選択肢・複合解答を補正。 2021年秋期問2〜11を問題原本の設問ページと照合し、解答形式・制限文字数・複合回答欄を修正。 2022年春期問2〜11の設問画像を直接確認し、解答形式、字数、分割欄を補正。 2022年秋期問2〜11の設問ページを原本画像で照合。選択・字数・複合欄を補正。 2023年春期問2〜11の設問画像で解答種類・字数・複合回答欄を直接確認。 2023年秋期問2〜11を原本設問画像で照合し、選択式・文字数制限・複合欄を修正。 2024年度春期の問2〜11を原本設問画像と照合し、選択式、字数制限、複合欄の対応を補正。 2024年秋期問2〜11を原本問題画像で照合。複数選択、文字数、記述・数値の分割を更新。 2025年春期問2～11を原本と照合し、問5の35字・四択、問8の複数選択、問11の5/10/5/10字制限を補正。 2025年秋期問2〜11の解答欄を原本問題画像と照合し、選択式・文字数・複合回答を補正。 2026-11-30再照合：2016年春秋・2017年春の残存未検証欄を問題画像と公式解答例で確認。旧紙試験の解答要求から練習用コントロールに対応付け、実CBTの表示とは区別する。 2026-11-30再照合：2017年秋〜2025年秋の残存未検証欄（2025年春を除く）の設問ページを確認し、項番選択・順不同・字数制限・誤読を補正。",
   "sessions": {
     "ap-b-2016-spring": {
       "1": {
@@ -2192,17 +2192,25 @@
           "type": "short",
           "maxLength": 40,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-1": {
           "type": "short",
           "maxLength": 30,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-2": {
           "type": "single",
@@ -2238,9 +2246,13 @@
           "type": "short",
           "maxLength": 30,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -2959,17 +2971,25 @@
           "type": "short",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s1-2": {
           "type": "short",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s2-1": {
           "type": "single",
@@ -2990,17 +3010,25 @@
           "type": "short",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s2-3": {
           "type": "short",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s2-4": {
           "type": "single",
@@ -3046,6 +3074,15 @@
             "ウ",
             "エ"
           ]
+        },
+        "s1-3": {
+          "verified": true,
+          "grading": "llm",
+          "type": "word",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -3926,9 +3963,13 @@
           "type": "short",
           "maxLength": 35,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s2-2": {
           "type": "single",
@@ -3949,9 +3990,13 @@
           "type": "short",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-1": {
           "type": "word",
@@ -3973,9 +4018,13 @@
           "type": "short",
           "maxLength": 30,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -4627,9 +4676,13 @@
           "type": "short",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s2-3": {
           "type": "single",
@@ -5536,9 +5589,13 @@
           "type": "short",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s2-2": {
           "type": "single",
@@ -5574,25 +5631,37 @@
           "type": "short",
           "maxLength": 25,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-2": {
           "type": "short",
           "maxLength": 25,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-3": {
           "type": "short",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -6307,9 +6376,13 @@
           "type": "short",
           "maxLength": 25,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s2-1": {
           "type": "word",
@@ -6391,9 +6464,13 @@
           "type": "short",
           "maxLength": 35,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s6-2": {
           "type": "word",
@@ -6942,6 +7019,18 @@
           "grading": "llm",
           "maxLength": 15,
           "maxLengthVerified": true
+        },
+        "s3-4": {
+          "verified": true,
+          "grading": "llm",
+          "type": "short",
+          "maxLength": 15,
+          "maxLengthVerified": true,
+          "prompt": "空欄cに入る字句を15字以内で答える。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "10": {
@@ -7164,17 +7253,25 @@
           "type": "short",
           "maxLength": 30,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-3": {
           "type": "short",
           "maxLength": 35,
           "maxLengthVerified": true,
-          "verified": false,
+          "verified": true,
           "grading": "llm",
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -8756,19 +8853,27 @@
         },
         "s1-4": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 40,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s1-5": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 35,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s2-1": {
           "type": "single",
@@ -9506,11 +9611,44 @@
         },
         "s3-2": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 30,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "reference": "危殆化していない暗号化通信方式を採用するため",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s1-3": {
+          "verified": true,
+          "grading": "llm",
+          "type": "word",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。",
+          "reference": "診3"
+        },
+        "s2-3": {
+          "verified": true,
+          "grading": "llm",
+          "type": "word",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s2-4": {
+          "verified": true,
+          "grading": "llm",
+          "type": "word",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -10277,19 +10415,27 @@
         },
         "s2-3": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-1": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 25,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-2": {
           "type": "single",
@@ -10308,11 +10454,33 @@
         },
         "s4-1": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 35,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s2-1": {
+          "verified": true,
+          "grading": "llm",
+          "type": "word",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s2-2": {
+          "verified": true,
+          "grading": "llm",
+          "type": "word",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -11212,27 +11380,39 @@
         },
         "s3-1": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 30,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-2": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 25,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-3": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 30,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -12844,11 +13024,148 @@
         },
         "s4-2": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s1-2": {
+          "verified": true,
+          "grading": "exact",
+          "type": "dropdown",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correct": [
+            "5"
+          ],
+          "prompt": "表1の項番を選ぶ。",
+          "sourcePages": [
+            2,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s2-1": {
+          "verified": true,
+          "grading": "exact",
+          "type": "dropdown",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "correct": [
+            "5"
+          ],
+          "prompt": "表3の項番を選ぶ。",
+          "sourcePages": [
+            3,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s3-2": {
+          "verified": true,
+          "grading": "llm",
+          "type": "dropdown",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "reference": "3",
+          "prompt": "表3の項番を選ぶ。bとcの順序は問わない。",
+          "sourcePages": [
+            3,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s3-3": {
+          "verified": true,
+          "grading": "llm",
+          "type": "dropdown",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "reference": "6",
+          "prompt": "表3の項番を選ぶ。bとcの順序は問わない。",
+          "sourcePages": [
+            3,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s3-4": {
+          "verified": true,
+          "grading": "llm",
+          "type": "dropdown",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "reference": "5",
+          "prompt": "表3の項番を選ぶ。bとcの順序は問わない。",
+          "sourcePages": [
+            3,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
+        },
+        "s4-1": {
+          "verified": true,
+          "grading": "exact",
+          "type": "single",
+          "options": [
+            "ア",
+            "イ",
+            "ウ",
+            "エ"
+          ],
+          "correct": [
+            "ア"
+          ],
+          "prompt": "図1の記号を選ぶ。",
+          "sourcePages": [
+            4,
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -13531,19 +13848,27 @@
       "1": {
         "s1-1": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 40,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s1-2": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 30,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s2-2": {
           "type": "single",
@@ -13615,11 +13940,15 @@
         },
         "s2-6": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 20,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-1": {
           "type": "single",
@@ -13634,6 +13963,33 @@
             "ウ"
           ],
           "prompt": "解答群から一つ選び、記号で答える。"
+        },
+        "s2-1": {
+          "verified": true,
+          "grading": "exact",
+          "type": "dropdown",
+          "options": [
+            "1.1",
+            "1.2",
+            "1.3",
+            "1.4",
+            "1.5",
+            "1.6",
+            "2.1",
+            "2.2",
+            "2.3",
+            "2.4",
+            "2.5"
+          ],
+          "correct": [
+            "1.6"
+          ],
+          "prompt": "表1・2の手順番号を選ぶ。",
+          "sourcePages": [
+            3,
+            4
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         }
       },
       "2": {
@@ -14353,27 +14709,39 @@
         },
         "s2-2": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 25,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-1": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 15,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-2": {
           "type": "short",
-          "verified": false,
+          "verified": true,
           "grading": "llm",
           "maxLength": 30,
           "maxLengthVerified": true,
-          "prompt": "指定字数以内で説明してください。"
+          "prompt": "指定字数以内で説明してください。",
+          "sourcePages": [
+            5
+          ],
+          "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
         },
         "s3-3": {
           "type": "multi",
@@ -15234,10 +15602,14 @@
             "type": "short",
             "reference": "秘密書類の持出し",
             "grading": "llm",
-            "verified": false,
+            "verified": true,
             "maxLength": 15,
             "maxLengthVerified": true,
-            "prompt": "貸与によって低減できる不正行為を15字以内で答える。"
+            "prompt": "貸与によって低減できる不正行為を15字以内で答える。",
+            "sourcePages": [
+              4
+            ],
+            "formatBasis": "IPA旧午後問題の解答要求を確認。旧試験の実CBTウィジェットは公表されていないため練習用UIに対応付け。"
           }
         ]
       },
